@@ -2,17 +2,16 @@
 product: adobe campaign
 title: Journey-Versionen
 description: Erfahren Sie mehr über Journey-Versionen
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 554d1f60-5d46-4e75-afcb-8209b127c4cd
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
-workflow-type: ht
-source-wordcount: '302'
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+workflow-type: tm+mt
+source-wordcount: '303'
 ht-degree: 100%
-
 ---
-
 # Journey-Versionen{#concept_ldc_k55_zgb}
 
 
@@ -40,7 +39,7 @@ Wenn Sie eine Live-Journey ändern müssen, müssen Sie eine neue Version Ihrer 
 
    >[!NOTE]
    >
-   >Sie können eine neue Version nur über die letzte Version einer Journey erstellen.
+   >Sie können eine neue Version nur aus der neuesten Version einer Journey erstellen.
 
 1. Nehmen Sie Ihre Änderungen vor, klicken Sie auf **[!UICONTROL Veröffentlichen]** und bestätigen Sie.
 

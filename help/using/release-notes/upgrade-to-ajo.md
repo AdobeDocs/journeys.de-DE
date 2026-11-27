@@ -6,9 +6,10 @@ exl-id: 887fd3bb-bcd3-4a6d-9817-43049c51ecba
 product_v2:
   - id: cf67d108-ecf9-4fde-af49-3a3c39083bc8
     internal-label: Journey Orchestration
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+badge: label="Legacy" type="Informative"
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '772'
+source-wordcount: '773'
 ht-degree: 95%
 ---
 # Aktualisieren Ihrer Journey Orchestration-Umgebung auf Adobe Journey Optimizer{#ugrade-ajo}
@@ -64,7 +65,7 @@ Profitieren Sie von den Vorteilen anderer aktueller **Adobe Journey Optimizer-Fu
 
 ### Muss ich etwas planen, um von Journey Orchestration auf Adobe Journey Optimizer umzusteigen?
 
-Nein, Sie müssen nicht migrieren und nichts unternehmen. Weder gibt es Ausfallzeiten, noch müssen Sie zusätzliche Investitionen tätigen. Sie müssen nur Ihre Vereinbarung mit Adobe aktualisieren, wir erledigen den Rest. Wenden Sie sich an Ihre Kundenbetreuer, um Anweisungen zur Einleitung dieses Prozesses zu erhalten.
+Nein, Sie müssen nicht migrieren und nichts unternehmen. Weder gibt es Ausfallzeiten, noch müssen Sie zusätzliche Investitionen tätigen. Sie müssen nur Ihre Vereinbarung mit Adobe aktualisieren, wir erledigen den Rest. Wenden Sie sich an Ihren Kundenbetreuer bzw. Ihre Kundenbetreuerin, um Anweisungen zur Einleitung dieses Prozesses zu erhalten.
 
 ### Geht durch den Wechsel irgendetwas verloren?
 
@@ -91,8 +92,8 @@ Ja, das ist normal. Möglicherweise wird das Element „Journey Orchestration“
 
 Wenn Sie auf Adobe Journey Optimizer umsteigen, können Sie die Integration zwischen Journeys und Adobe Campaign Standard weiterhin nutzen, indem Sie Ihre Customer Journey in Adobe Journey Optimizer entwickeln und den Versand Adobe Campaign Standard überlassen.
 
-Aufgrund der Funktionsweise des Berichtstapels in Adobe Journey Optimizer werden beim Reporting jedoch keine Journey- und Campaign Standard-Daten kombiniert. Journey-Informationen sind in Adobe Journey Optimizer-Berichten und Versandinformationen in Adobe Campaign Standard verfügbar. Experience Platform kann so konfiguriert werden, dass Adobe Campaign Standard-Daten nach Adobe Experience Platform zurückgeholt und dadurch Customer Journey Analytics ([weitere Informationen](https://business.adobe.com/de/products/experience-platform/customer-journey-analytics.html)) oder anderen Reporting-Tools von Drittanbietern wie Tableau oder PowerBI zur Verfügung gestellt werden können.
+Aufgrund der Funktionsweise des Berichtstapels in Adobe Journey Optimizer werden beim Reporting jedoch keine Journey- und Campaign Standard-Daten kombiniert. Journey-Informationen sind in Adobe Journey Optimizer-Berichten und Versandinformationen in Adobe Campaign Standard verfügbar. Experience Platform kann so konfiguriert werden, dass Adobe Campaign Standard-Daten nach Adobe Experience Platform zurückgeholt und dadurch Customer Journey Analytics ([weitere Informationen](https://business.adobe.com/products/experience-platform/customer-journey-analytics.html)) oder anderen Reporting-Tools von Drittanbietern wie Tableau oder PowerBI zur Verfügung gestellt werden können.
 
-Adobe Journey Optimizer-Berichte eignen sich am besten für die Verwendung der vordefinierten Messaging-Funktionen von Adobe Journey Optimizer (verfügbar in dedizierten Adobe Journey Optimizer-Angeboten). Weitere Informationen zur Erstellung von Nachrichten in der Journey-Arbeitsfläche finden Sie auf [dieser Seite](https://experienceleague.adobe.com/docs/journey-optimizer/using/messages/messages-in-journeys.html?lang=de).
+Adobe Journey Optimizer-Berichte funktionieren am besten, wenn die vordefinierten Messaging-Funktionen von Adobe Journey Optimizer verwendet werden (verfügbar in dedizierten Adobe Journey Optimizer-Angeboten). Weitere Informationen zur Erstellung von Nachrichten in der Journey-Arbeitsfläche finden Sie auf [dieser Seite](https://experienceleague.adobe.com/docs/journey-optimizer/using/messages/messages-in-journeys.html?lang=de).
 
 Wenden Sie sich für weitere Informationen an Ihre Kundenbetreuer.

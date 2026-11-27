@@ -1,7 +1,8 @@
 ---
 product: adobe campaign
 title: Konfigurieren der Datenquellen
-description: Erfahren Sie, wie Sie die Datenquelle für eine Journey in einem erweiterten Anwendungsfall konfigurieren
+description: Erfahren Sie, wie Sie die Datenquelle für den erweiterten Journey-Anwendungsfall konfigurieren
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '533'
+source-wordcount: '534'
 ht-degree: 100%
 ---
 # Konfigurieren der Datenquellen {#concept_vml_hdy_w2b}
@@ -71,11 +72,11 @@ Zudem muss geprüft werden, ob die Person im Hotelreservierungssystem über eine
    >
    >Aus Sicherheitsgründen wird die Verwendung von HTTPS dringend empfohlen.
 
-1. Konfigurieren Sie die Authentifizierung je nach Konfiguration des externen Dienstes: **[!UICONTROL Keine Authentifizierung]**, **[!UICONTROL Einfach]**, **[!UICONTROL Benutzerdefiniert]** oder **[!UICONTROL API-Schlüssel]**. In unserem Beispiel wählen wir als Typ „Einfach“ und geben den Benutzernamen und das Passwort für den API-Aufruf an.
+1. Konfigurieren Sie die Authentifizierung je nach Konfiguration des externen Dienstes: **[!UICONTROL Keine Authentifizierung]**, **[!UICONTROL Einfach]**, **[!UICONTROL Benutzerdefiniert]** oder **[!UICONTROL API-Schlüssel]**. In unserem Beispiel wählen wir als Typ „Basic“ und geben den Benutzernamen und das Passwort für den API-Aufruf an.
 
    ![](../assets/journeyuc2_10.png)
 
-1. Klicken Sie auf **[!UICONTROL Neue Feldergruppe hinzufügen]**, um die abzurufenden Informationen und die API-Parameter zu definieren. In unserem Beispiel gibt es nur einen Parameter (die ID). Daher müssen wir eine Feldergruppe mit den folgenden Informationen erstellen:
+1. Klicken Sie auf **[!UICONTROL Neue Feldergruppe hinzufügen]**, um die abzurufenden Informationen und die API-Parameter zu definieren. In unserem Beispiel gibt es nur einen Parameter (die ID). Daher müssen wir eine Feldgruppe mit den folgenden Informationen erstellen:
 
    * **[!UICONTROL Methode]**: Wählen Sie die POST- oder GET-Methode aus. In unserem Beispiel wählen wir die GET-Methode aus.
    * **[!UICONTROL Antwort-Payload]**: Klicken Sie in das Feld **[!UICONTROL Payload]** und fügen Sie ein Beispiel der Payload ein. Überprüfen Sie, ob die Feldtypen korrekt sind. Jedes Mal, wenn die API aufgerufen wird, ruft das System alle im Payload-Beispiel enthaltenen Felder ab. In unserem Beispiel enthält die Payload nur den Buchungsstatus:

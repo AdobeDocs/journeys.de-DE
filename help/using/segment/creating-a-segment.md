@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Erstellen eines Segments
 description: Erfahren Sie, wie Sie ein Segment verwenden
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '196'
+source-wordcount: '197'
 ht-degree: 100%
 ---
 # Erstellen eines Segments {#creating-a-segment}
@@ -40,7 +41,7 @@ Sie können ein Segment entweder mit dem [Segmentierungsdienst von Adobe Experie
 
    ![](../assets/segment1.png)
 
-1. Klicken Sie auf **[!UICONTROL Hinzufügen]**, um ein neues Segment zu erstellen. Im Bildschirm für die Segmentdefinition können Sie alle erforderlichen Felder konfigurieren, um Ihr Segment einzurichten. Die Konfiguration verläuft genauso wie beim Segmentierungsdienst. Weiterführende Informationen finden Sie im [Benutzerhandbuch zu Segment Builder](https://experienceleague.adobe.com/docs/experience-platform/segmentation/ui/overview.html?lang=de).
+1. Klicken Sie auf **[!UICONTROL Hinzufügen]**, um ein neues Segment zu erstellen. Im Bildschirm für die Segmentdefinition können Sie alle erforderlichen Felder konfigurieren, um Ihr Segment zu definieren. Die Konfiguration verläuft genauso wie beim Segmentierungsdienst. Weiterführende Informationen finden Sie im [Benutzerhandbuch zu Segment Builder](https://experienceleague.adobe.com/docs/experience-platform/segmentation/ui/overview.html?lang=de).
 
    ![](../assets/segment2.png)
 

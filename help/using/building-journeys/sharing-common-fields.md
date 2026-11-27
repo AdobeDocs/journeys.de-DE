@@ -2,17 +2,16 @@
 product: adobe campaign
 title: Gemeinsame Felder für journeySteps-Ereignisse
 description: Gemeinsame Felder für journeySteps-Ereignisse
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 5cf8e6b5-2162-4aa3-b071-96ede31948e6
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '635'
+source-wordcount: '636'
 ht-degree: 100%
-
 ---
-
 # Gemeinsame Felder für journeySteps-Ereignisse {#sharing-common-fields}
 
 
@@ -24,7 +23,7 @@ ht-degree: 100%
 >_Diese Dokumentation bezieht sich auf veraltete Journey Orchestration-Materialien, die durch Journey Optimizer ersetzt wurden. Wenden Sie sich an Ihr Accountteam, wenn Sie Fragen zu Ihrem Zugriff auf Journey Orchestration oder Journey Optimizer haben._
 
 
-Dieses Mixin wird von journeyStepEvent und journeyStepProfileEvent geteilt.
+Dieses Mixin wird von journeyStepEvent und journeyStepProfileEvent gemeinsam genutzt.
 
 Dies sind die gängigen XDM-Felder, die [!DNL Journey Orchestration] an Adobe Experience Platform sendet. Gemeinsame Felder werden für jeden Schritt gesendet, der während einer Journey verarbeitet wird. Für benutzerdefinierte Aktionen und Anreicherungen werden spezifischere Felder verwendet.
 
@@ -54,7 +53,7 @@ Typ: boolesch
 
 ## eventID
 
-Ereigniskennung in der Verarbeitung für die Schrittverarbeitung. Wenn es sich bei dem Ereignis um ein externes Ereignis handelt, ist der Wert dessen Ereignis-ID eventId. Wenn es sich bei dem Ereignis um ein internes Ereignis handelt, ist der Wert die interne eventId (wie z. B. scheduledNotificationReceived, executedAction).
+Ereigniskennung in der Verarbeitung für die Schrittverarbeitung. Wenn es sich bei dem Ereignis um ein externes Ereignis handelt, ist der Wert dessen eventId. Wenn es sich bei dem Ereignis um ein internes Ereignis handelt, ist der Wert die interne eventId (wie z. B. scheduledNotificationReceived, executedAction).
 
 Typ: Zeichenfolge
 
@@ -66,7 +65,7 @@ Typ: Zeichenfolge
 
 ## stepID
 
-Eindeutige Kennung des Schritts, der gerade verarbeitet wird.
+Eindeutige ID des Schritts, der gerade verarbeitet wird.
 
 Typ: Zeichenfolge
 
@@ -97,12 +96,12 @@ Typ: Zeichenfolge
 
 Der Status kann wie folgt lauten:
 
-* ended: Der Schritt weist keine Transition auf und seine Verarbeitung wurde erfolgreich beendet.
+* ended: Der Schritt weist keinen Übergang auf und seine Verarbeitung wurde erfolgreich beendet.
 * error: Bei der Schrittverarbeitung ist ein Fehler aufgetreten.
 * transitions: Der Schritt wartet darauf, bis ein Ereignis durch Transition in einen anderen Schritt gelangt.
 * capped: Der Schritt ist aufgrund eines Begrenzungsfehlers fehlgeschlagen, der während einer Aktion oder Anreicherung ausgelöst wurde.
-* timedout: Der Schritt ist aufgrund eines Zeitüberschreitungsfehlers fehlgeschlagen, der während einer Aktion oder Anreicherung ausgelöst wurde.
-* instanceTimedout: Der Schritt hat die Verarbeitung gestoppt, da die Instanz ihren Zeitüberschreitungswert erreicht hat.
+* timedout: Der Schritt ist aufgrund eines Timeout-Fehlers fehlgeschlagen, der während einer Aktion oder Anreicherung ausgelöst wurde.
+* instanceTimedout: Der Schritt hat die Verarbeitung gestoppt, da die Instanz ihren Timeout erreicht hat.
 
 ## journeyID
 

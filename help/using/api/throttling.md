@@ -1,8 +1,9 @@
 ---
 product: adobe campaign
-title: Arbeiten mit der Einschränkungs-API
+title: Arbeiten mit der Throttling-API
 description: Erfahren Sie mehr über die Drosselungs-API
 products: journeys
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -19,12 +20,12 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '835'
+source-wordcount: '836'
 ht-degree: 100%
 ---
-# Arbeiten mit der Einschränkungs-API
+# Arbeiten mit der Throttling-API
 
 
 >[!CAUTION]
@@ -204,7 +205,7 @@ Anwendungsfall 5: **Aktualisieren einer bereits bereitgestellten Drosselungskonf
 
 ## Lebenszyklus der Konfiguration auf Laufzeitebene {#config}
 
-Wenn die Bereitstellung einer Konfiguration aufgehoben wird, wird sie auf Laufzeitebene als inaktiv markiert und ausstehende Ereignisse werden 24 Stunden lang weiter verarbeitet. Sie wird dann im Laufzeit-Service gelöscht.
+Wenn die Bereitstellung einer Konfiguration aufgehoben wird, wird sie auf Laufzeitebene als inaktiv markiert und ausstehende Ereignisse werden 24 Stunden lang weiter verarbeitet. Sie wird dann im Laufzeitdienst gelöscht.
 
 Nachdem die Bereitstellung einer Konfiguration aufgehoben wurde, ist es möglich, die Konfiguration zu aktualisieren und erneut bereitzustellen. Dadurch wird eine neue Laufzeitkonfiguration erstellt, die bei der bevorstehenden Aktionsausführung berücksichtigt wird.
 

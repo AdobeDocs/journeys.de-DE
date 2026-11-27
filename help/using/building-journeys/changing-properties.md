@@ -2,17 +2,16 @@
 product: adobe campaign
 title: Ändern von Eigenschaften
 description: Erfahren Sie, wie Sie Eigenschaften ändern
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 06d26078-b9b8-4dc4-918d-0f2426d00f54
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
-workflow-type: ht
-source-wordcount: '628'
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+workflow-type: tm+mt
+source-wordcount: '629'
 ht-degree: 100%
-
 ---
-
 # Ändern von Eigenschaften {#concept_prq_wqt_52b}
 
 
@@ -59,9 +58,9 @@ Zusätzlich zu dem in den Journey-Aktivitäten verwendeten [Timeout](#timeout_an
 
 >[!NOTE]
 >
->[!DNL Journey Orchestration] reagiert nicht direkt auf Datenschutz-Opt-out-, Zugriffs- oder Löschanfragen. Der globale Timeout stellt jedoch sicher, dass Kontakte auf keinen Fall länger als 30 Tage in der Journey bleiben.
+>[!DNL Journey Orchestration] reagiert nicht direkt auf Datenschutz-Opt-out-, Zugriffs- oder Löschanfragen. Der globale Timeout stellt jedoch sicher, dass Kontakte auf keinen Fall länger als 30 Tage in einer Journey bleiben.
 
-Aufgrund des Journey-Timeouts von 30 Tagen können wir, wenn der erneute Eintritt in die Journey nicht erlaubt ist, nicht sicherstellen, dass die Sperrung des erneuten Eintritts nach mehr als 30 Tagen erhalten bleibt. Da wir alle Informationen über Personen, die in die Journey eingetreten sind, 30 Tage nach deren Eintritt entfernen, können wir nicht wissen, dass die Person vor mehr als 30 Tagen bereits Eintritt hatte.
+Aufgrund des Journey-Timeouts von 30 Tagen können wir, wenn der erneute Eintritt in die Journey nicht erlaubt ist, nicht sicherstellen, dass die Sperrung des erneuten Eintritts nach mehr als 30 Tagen erhalten bleibt. Da wir alle Informationen über Personen, die in die Journey eingetreten sind, 30 Tage nach deren Eintritt entfernen, können wir nicht wissen, ob die Person bereits vor mehr als 30 Tagen eingetreten ist.
 
 ## Zeitzone und Zeitzone des Profils {#timezone}
 

@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Informationen zum erweiterten Anwendungsfall
 description: Erfahren Sie mehr über die Journey mit dem erweiterten Anwendungsfall
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '482'
+source-wordcount: '483'
 ht-degree: 100%
 ---
 # Informationen zum erweiterten Anwendungsfall{#concept_vzy_ncy_w2b}
@@ -51,7 +52,7 @@ Anschließend prüfen wir zwei Bedingungen:
 * Wenn die Person kein Mitglied des Treueprogramms ist, senden wir ihr eine E-Mail, um ihr eine Mitgliedschaft im Treueprogramm anzubieten.
 * Wenn die Person bereits Mitglied des Treueprogramms ist, prüfen wir, ob sie über eine Zimmerreservierung verfügt:
   * Wenn das nicht der Fall ist, senden wir eine Push-Benachrichtigung mit Zimmerpreisen.
-  * Wenn eine Reservierung vorhanden ist, senden wir der Person eine Willkommens-Push-Benachrichtigung. Und falls diese Person dann in den nächsten sechs Stunden das Restaurant betritt, senden wir ihr eine Push-Benachrichtigung mit einem Rabattangebot für eine Mahlzeit.
+  * Wenn eine Reservierung vorhanden ist, senden wir der Person eine Willkommens-Push-Benachrichtigung. Und falls diese Person dann in den nächsten sechs Stunden das Restaurant betritt, senden wir ihr eine Push-Benachrichtigung mit einem Rabatt auf eine Mahlzeit.
 
 ![](../assets/journeyuc2_29.png)
 
@@ -73,6 +74,6 @@ Adobe Campaign Standard ist so konfiguriert, dass E-Mails und Push-Benachrichtig
 
 Als Schlüssel zur Identifizierung des Kunden im Hotelreservierungssystem dient die Experience Cloud-ID.
 
-Ereignisse werden vom Mobiltelefon des Kunden gesendet, sobald es in der Nähe eines Beacons entdeckt wird. Sie müssen eine App einrichten, damit Ereignisse vom Mobiltelefon des Kunden an das Mobile SDK gesendet werden.
+Ereignisse werden vom Mobiltelefon des Kunden gesendet, sobald es in der Nähe eines Beacons entdeckt wird. Sie müssen eine App entwickeln, damit Ereignisse vom Mobiltelefon des Kunden oder der Kundin an das Mobile SDK gesendet werden.
 
 Das Feld „Mitglied des Treueprogramms“ ist ein benutzerdefiniertes Feld und wurde in XDM für unsere spezielle Organisations-ID hinzugefügt.

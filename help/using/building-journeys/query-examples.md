@@ -5,13 +5,12 @@ topic: Content Management
 role: User
 level: Intermediate
 exl-id: 07d25f8e-0065-4410-9895-ffa15d6447bb
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+badge: label="Legacy" type="Informative"
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '1341'
+source-wordcount: '1342'
 ht-degree: 100%
-
 ---
-
 # Beispiele für Abfragen{#query-examples}
 
 
@@ -27,7 +26,7 @@ In diesem Abschnitt werden einige häufig verwendete Beispiele für die Abfrage 
 
 Stellen Sie sicher, dass die in Ihren Abfragen verwendeten Felder im entsprechenden Schema über zugeordnete Werte verfügen.
 
-## Anwendungsfälle für Tracking-Datensätze {#tracking-datasets}
+## Anwendungsfälle für Tracking-Datensatz {#tracking-datasets}
 
 Im Folgenden finden Sie eine Liste der Tracking-Datensätze und zugehörige Anwendungsfälle:
 
@@ -121,7 +120,7 @@ select  _experience.customerJourneyManagement.pushChannelContext.platform, SUM (
 
 Datensatz für die Aufnahme von Schritt-Ereignissen für Benutzende in der Journey.
 
-Das zugehörige Schema ist das Journey-Schritt-Ereignis-Schema für Journey Orchestration.
+Das zugehörige Schema ist das Journey-Schrittereignis-Schema für Journey-Orchestrierung.
 
 _Anwendungsfälle für Berichte_
 
@@ -179,7 +178,7 @@ AND _experience.journeyOrchestration.stepEvents.journeyVersionID = '67b14482-143
 GROUP BY _experience.journeyOrchestration.stepEvents.actionExecutionError
 ```
 
-Diese Abfrage gibt alle Fehler zurück, die beim Ausführen einer Aktion in einer Journey aufgetreten sind, zusammen mit der Anzahl der aufgetretenen Fehler.
+Diese Abfrage gibt alle verschiedenen Fehler zurück, die beim Ausführen einer Aktion in einer Journey aufgetreten sind, zusammen mit der Anzahl, wie oft jeder Fehler aufgetreten ist.
 
 ## Profilbasierte Abfragen {#profile-based-queries}
 
@@ -253,7 +252,7 @@ _experience.journeyOrchestration.stepEvents.journeyVersionID = '67b14482-143e-4f
 _experience.journeyOrchestration.stepEvents.profileID = 'saurgarg@adobe.com'
 ```
 
-Die Abfrage gibt die Liste aller Nachrichten zusammen mit der Anzahl der für das ausgewählte Profil aufgerufenen Nachrichten zurück.
+Die Abfrage gibt die Liste aller Nachrichten zusammen mit der Anzahl ihrer Aufrufe für das ausgewählte Profil zurück.
 
 **Ermitteln aller Nachrichten, die ein Profil in den letzten 30 Tagen erhalten hat**
 
@@ -405,7 +404,7 @@ _experience.journeyOrchestration.journey.versionID = '180ad071-d42d-42bb-8724-2a
 _experience.journeyOrchestration.serviceEvents.segmentExportJob.eventCode = 'ERROR_INSTANCE_BAD_NAMESPACE'
 ```
 
-Die Abfrage gibt alle Profil-IDs zurück, die von der Journey verworfen wurden, da sie einen ungültigen Namespace oder keine Kennung für diesen Namespace hatten.
+Die Abfrage gibt alle Profil-IDs zurück, die von der Journey verworfen wurden, da sie einen ungültigen Namespace oder keine Identität für diesen Namespace hatten.
 
 **Anzahl der Profile, die von der Journey verworfen wurden, weil keine Identitätszuordnung vorhanden war**
 
@@ -497,7 +496,7 @@ Es werden alle Service-Ereignisse im Zusammenhang mit der angegebenen Journey-Ve
 
 * Erstellung des Themas
 * Erstellung von Exportaufträgen
-* Beendigung der Exportaufträge (mit Metriken zu exportierten Profilen)
+* Beendigung des Exportauftrags (mit Metriken zu exportierten Profilen)
 * Abbruch der Worker-Verarbeitung
 
 Zusätzlich können Probleme identifiziert werden wie z. B.:
@@ -561,7 +560,7 @@ WHERE
     )
 ```
 
-Wenn kein Eintrag zurückgegeben wird, bedeutet dies, dass
+Wenn kein Eintrag zurückgegeben wird, bedeutet dies, dass entweder:
 
 * bei der Erstellung des Themas oder des Exportauftrags ein Fehler aufgetreten ist
 * der Exportauftrag noch ausgeführt wird

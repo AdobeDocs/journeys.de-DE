@@ -3,13 +3,12 @@ product: adobe campaign
 title: Erstellen eines Testprofils
 description: Erfahren Sie mehr über die Erstellung von Testprofilen
 exl-id: f1be46a8-04b9-4f40-b18e-9099099d2e1c
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+badge: label="Legacy" type="Informative"
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '796'
+source-wordcount: '797'
 ht-degree: 100%
-
 ---
-
 # Erstellen von Testprofilen {#create-test-profiles}
 
 
@@ -25,7 +24,7 @@ Bei der Verwendung des Testmodus in einer Journey sind Testprofile erforderlich.
 
 In Adobe Experience Platform gibt es verschiedene Möglichkeiten, ein Testprofil zu erstellen. In dieser Dokumentation konzentrieren wir uns auf zwei Methoden: Hochladen einer [CSV-Datei](../building-journeys/creating-test-profiles.md#create-test-profiles-csv) und Verwenden von [API-Aufrufen](../building-journeys/creating-test-profiles.md#create-test-profiles-api). Sie können auch eine JSON-Datei in einem Datensatz hochladen. Weitere Informationen finden Sie in der [Dokumentation zur Datenaufnahme](https://experienceleague.adobe.com/docs/experience-platform/ingestion/tutorials/ingest-batch-data.html?lang=de#add-data-to-dataset).
 
-Mit diesen Importmethoden können Sie auch Attribute von Profilen aktualisieren. Auf diese Weise können Sie ein vorhandenes Profil in ein Testprofil umwandeln. Verwenden Sie einfach einen ähnlichen Datei- oder API-Aufruf und schließen Sie nur das Feld „testProfile“ mit dem Wert „true“ ein.
+Mit diesen Importmethoden können Sie auch Attribute von Profilen aktualisieren. Auf diese Weise können Sie ein vorhandenes Profil in ein Testprofil umwandeln. Verwenden Sie einfach eine ähnliche Datei oder einen API-Aufruf und schließen Sie nur das Feld „testProfile“ mit dem Wert „true“ ein.
 
 Das Erstellen eines Testprofils ähnelt dem Erstellen von Standardprofilen in Adobe Experience Platform. Weitere Informationen finden Sie in der [Dokumentation zu Echtzeit-Kundenprofilen](https://experienceleague.adobe.com/docs/experience-platform/profile/home.html?lang=de).
 
@@ -100,7 +99,7 @@ In Adobe Experience Platform können Sie Profile erstellen, indem Sie eine CSV-D
 1. Vergewissern Sie sich, dass die Testprofile korrekt hinzugefügt wurden.
    ![](../assets/test-profiles-21.png)
 
-Ihre Testprofile werden hinzugefügt und können jetzt beim Testen einer Journey verwendet werden. Weitere Informationen finden Sie in [diesem Abschnitt](../building-journeys/testing-the-journey.md).
+Ihre Testprofile wurden hinzugefügt und können jetzt beim Testen einer Journey verwendet werden. Weitere Informationen finden Sie in [diesem Abschnitt](../building-journeys/testing-the-journey.md).
 >[!NOTE]
 >
 > Weitere Informationen zu CSV-Importen finden Sie in der [Dokumentation zur Datenaufnahme](https://experienceleague.adobe.com/docs/experience-platform/ingestion/tutorials/map-a-csv-file.html?lang=de#tutorials).

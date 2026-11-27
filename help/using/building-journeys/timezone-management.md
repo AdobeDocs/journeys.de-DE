@@ -2,17 +2,16 @@
 product: adobe campaign
 title: Zeitzonen-Management
 description: Erfahren Sie mehr über das Zeitzonen-Management
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: c0e67849-caa0-4045-94ed-38e483054e1d
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
-workflow-type: ht
-source-wordcount: '335'
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+workflow-type: tm+mt
+source-wordcount: '336'
 ht-degree: 100%
-
 ---
-
 # Zeitzonen-Management {#timezone_management}
 
 
@@ -59,4 +58,4 @@ Wenn für ein Profil eine Zeitzone definiert wurde, wird diese von der Journey a
 
 ## Verwenden von Zeitzonen in Ausdrücken {#timezone-in-expressions}
 
-Das Start- und Enddatum einer Journey kann nicht mit einer bestimmten Zeitzone verknüpft werden. Es wird automatisch mit der Zeitzone der Instanz verbunden.
+Das Start- und Enddatum einer Journey können nicht mit einer bestimmten Zeitzone verknüpft werden. Sie werden automatisch der Zeitzone der Instanz zugeordnet.

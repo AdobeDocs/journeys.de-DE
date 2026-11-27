@@ -1,7 +1,8 @@
 ---
 product: adobe campaign
-title: Informationen zu ExperienceEvent-Schemata für Journey Orchestration-Ereignisse
-description: Erfahren Sie mehr über ExperienceEvent-Schemata für Journey Orchestration-Ereignisse.
+title: Informationen zu ExperienceEvent-Schemata für Journey-Orchestrierung-Ereignisse
+description: Erfahren Sie mehr über ExperienceEvent-Schemata für Journey-Orchestrierung-Ereignisse.
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '786'
+source-wordcount: '787'
 ht-degree: 100%
 ---
 # Informationen zu ExperienceEvent-Schemata für [!DNL Journey Orchestration]-Ereignisse
@@ -55,7 +56,7 @@ Jedes XDM-Schema, das für [!DNL Journey Orchestration]-Ereignisse verwendet wir
 
   ![](../assets/schema3.png)
 
-* Deklarieren Sie ein Identitätsfeld zur Identifizierung des Themas des Ereignisses. Wenn keine Identität angegeben wird, kann eine Identitätszuordnung verwendet werden. Dies wird nicht empfohlen.
+* Deklarieren Sie ein Identitätsfeld zur Identifizierung des Subjekts des Ereignisses. Wenn keine Identität angegeben wird, kann eine Identitätszuordnung verwendet werden. Dies wird nicht empfohlen.
 
   ![](../assets/schema4.png)
 
@@ -75,7 +76,7 @@ Jedes XDM-Schema, das für [!DNL Journey Orchestration]-Ereignisse verwendet wir
 
 Mit Adobe Experience Platform können Sie Beziehungen zwischen Schemata definieren, um einen Datensatz als Lookup-Tabelle für einen anderen zu verwenden.
 
-Nehmen wir an, Ihr Marken-Datenmodell verfügt über ein Schema zur Erfassung von Käufen. Sie verfügen weiterhin über ein Schema für den Produktkatalog. Sie können die Produkt-ID im Kaufschema erfassen und eine Beziehung verwenden, um vollständigere Produktdetails aus dem Produktkatalog nachzuschlagen. So können Sie beispielsweise ein Segment für alle Kunden erstellen, die einen Laptop gekauft haben, ohne explizit alle Laptop-IDs auflisten oder alle Produktdetails aus Transaktionssystemen erfassen zu müssen.
+Nehmen wir an, Ihr Marken-Datenmodell verfügt über ein Schema zur Erfassung von Käufen. Sie verfügen auch über ein Schema für den Produktkatalog. Sie können die Produkt-ID im Kaufschema erfassen und eine Beziehung verwenden, um vollständigere Produktdetails aus dem Produktkatalog nachzuschlagen. So können Sie beispielsweise ein Segment für alle Kunden erstellen, die einen Laptop gekauft haben, ohne explizit alle Laptop-IDs auflisten oder alle Produktdetails aus Transaktionssystemen erfassen zu müssen.
 
 Um eine Beziehung zu definieren, benötigen Sie ein spezielles Feld im Quellschema, in diesem Fall das Feld „Produkt-ID“ im Kaufschema. Dieses Feld muss auf das Feld „Produkt-ID“ im Zielschema verweisen. Die Quell- und Zieltabellen müssen für Profile aktiviert sein und im Zielschema muss dieses gemeinsame Feld als primäre Identität definiert sein.
 

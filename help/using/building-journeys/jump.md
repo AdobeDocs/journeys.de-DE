@@ -2,17 +2,16 @@
 product: adobe campaign
 title: Springen zwischen Journeys
 description: Springen zwischen Journeys
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 520376aa-2cb5-46d6-8f21-3e03544f5da1
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '855'
+source-wordcount: '857'
 ht-degree: 100%
-
 ---
-
 # Springen zwischen Journeys {#jump}
 
 
@@ -25,7 +24,7 @@ ht-degree: 100%
 
 
 
-Mit der Aktionsaktivität **[!UICONTROL Sprung]** können Sie Kontakte von einer Journey in eine andere bewegen. Diese Funktion unterstützt:
+Mit der Aktionsaktivität **[!UICONTROL Sprung]** können Sie Kontakte von einer Journey in eine andere bewegen. Diese Funktion ermöglicht Folgendes:
 
 * Vereinfachung der Gestaltung sehr komplexer Journeys durch Aufteilung in mehrere Journeys
 * Erstellung von Journeys anhand allgemeiner und wiederverwendbarer Journey-Muster
@@ -63,9 +62,9 @@ In Journey B wird das erste Ereignis intern über die **[!UICONTROL Sprungaktivi
 * Sie können nicht in eine Journey springen, die mit einem **Segmentqualifikationsereignis** beginnt.
 * Dieselbe Journey darf nicht eine **[!UICONTROL Sprungaktivität]** und ein **Segmentqualifikationsereignis** gleichzeitig enthalten.
 * Sie können so viele **[!UICONTROL Sprungaktivitäten]** in eine Journey aufnehmen, wie Sie benötigen. Nach einem **[!UICONTROL Sprung]** können Sie jede erforderliche Aktivität hinzufügen.
-* Sie können beliebig viele Sprungstufen einfügen. So kann z. B. Journey A zu Journey B springen, welche zu Journey C springt, usw.
+* Sie können beliebig viele Sprungstufen einfügen. So kann z. B. Journey A zu Journey B springen, die zu Journey C springt, usw.
 * Auch die Ziel-Journey kann beliebig viele **[!UICONTROL Sprungaktivitäten]** umfassen.
-* Schleifenmuster werden nicht unterstützt. Es gibt keine Möglichkeit, zwei oder mehr Journeys miteinander zu verbinden, die eine Endlosschleife erzeugen würden. Der Konfigurationsbildschirm für **[!UICONTROL Sprungaktivitäten]** verhindert dies.
+* Schleifenmuster werden nicht unterstützt. Es gibt keine Möglichkeit, zwei oder mehr Journeys miteinander zu verknüpfen, die eine Endlosschleife erzeugen würden. Der Konfigurationsbildschirm für **[!UICONTROL Sprungaktivitäten]** verhindert dies.
 
 ### Ausführung
 

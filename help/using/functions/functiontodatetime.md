@@ -2,6 +2,7 @@
 product: adobe campaign
 title: toDateTime
 description: Erfahren Sie mehr über die Funktion „toDateTime“
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '97'
+source-wordcount: '98'
 ht-degree: 100%
 ---
 # toDateTime {#toDateTime}
@@ -39,7 +40,7 @@ Konversion
 
 | Parameter | Typ |
 |-----------|------------------|
-| Datum/Uhrzeit im ISO 8601-Format | Zeichenfolge |
+| Datum/Uhrzeit im ISO-8601-Format | Zeichenfolge |
 | Zeitzonen-ID | Zeichenfolge |
 | Datum/Uhrzeit ohne Zeitzone | dateTimeOnly |
 | Ganzzahliger Wert einer Epoche in Millisekunden | Ganzzahl |

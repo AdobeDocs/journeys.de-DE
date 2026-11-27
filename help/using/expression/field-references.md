@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Feldverweise
 description: Erfahren Sie mehr über Feldverweise in erweiterten Ausdrücken
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '614'
+source-wordcount: '615'
 ht-degree: 100%
 ---
 # Feldverweise {#concept_fkj_ll5_dgb}
@@ -38,8 +39,8 @@ Ein Feldverweis kann an ein Ereignis oder eine Feldgruppe angehängt werden. Die
 
 Wenn Sie in einem Feld Sonderzeichen verwenden, müssen Sie doppelte oder einfache Anführungszeichen nutzen. In den folgenden Fällen sind Anführungszeichen erforderlich:
 
-* das Feld beginnt mit numerischen Zeichen;
-* das Feld beginnt mit dem Zeichen „-“;
+* das Feld beginnt mit numerischen Zeichen
+* das Feld beginnt mit dem Zeichen „-“
 * das Feld enthält andere Zeichen als: _a_–_z_, _A_–_Z_, _0_–_9_, _,_-_.
 
 Wenn Ihr Feld zum Beispiel folgendermaßen lautet: _3h_: _#{OpenWeather.weatherData.rain.&#39;3h&#39;} > 0_
@@ -134,7 +135,7 @@ Um ein Element in einer Zuordnung abzurufen, verwenden Sie die Eingabefunktion m
 @{MyEvent.identityMap.entry('Email').first().id}
 ```
 
-In diesem Ausdruck erhalten wir den Eintrag für den Schlüssel „Email“ des Felds „IdentityMap“ eines Ereignisses. Der Eintrag „Email“ ist eine Sammlung, aus der wir mithilfe von „first()“ die „ID“ im ersten Element übernehmen. Weitere Informationen finden Sie auf [dieser Seite](../expression/collection-management-functions.md).
+In diesem Ausdruck erhalten wir den Eintrag für den Schlüssel „Email“ des Felds „IdentityMap“ eines Ereignisses. Der Eintrag „Email“ ist eine Sammlung, aus der wir mithilfe von „first()“ die „id“ im ersten Element übernehmen. Weitere Informationen finden Sie auf [dieser Seite](../expression/collection-management-functions.md).
 
 ### `firstEntryKey`-Funktion
 

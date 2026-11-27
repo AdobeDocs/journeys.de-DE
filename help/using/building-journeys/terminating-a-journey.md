@@ -2,17 +2,16 @@
 product: adobe campaign
 title: Abbrechen einer Journey
 description: Erfahren Sie, wie Sie eine Journey beenden
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 2d1b9d6b-0a53-436c-b251-ce77cb931aaa
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
-workflow-type: ht
-source-wordcount: '437'
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+workflow-type: tm+mt
+source-wordcount: '438'
 ht-degree: 100%
-
 ---
-
 # Abbrechen einer Journey
 
 
@@ -73,5 +72,5 @@ Alternativ können Sie auch folgendermaßen vorgehen:
 
 ![](../assets/finish_drop_down_list.png)
 
-1. Klicken Sie auf **[!UICONTROL Anhalten]**. Das folgende Dialogfeld wird angezeigt.
+1. Klicken Sie auf **[!UICONTROL Anhalten]**. Ein Dialogfeld wird angezeigt.
 1. Klicken Sie zur Bestätigung auf **[!UICONTROL Stoppen]**.

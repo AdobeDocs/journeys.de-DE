@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Zugriffsverwaltung
 description: Erfahren Sie mehr über die Zugriffsverwaltung.
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '1009'
+source-wordcount: '1010'
 ht-degree: 100%
 ---
 # Zugriffsverwaltung{#concept_rfj_wpt_52b}
@@ -69,7 +70,7 @@ In der Admin Console können Sie Ihren Benutzenden eines der folgenden vorkonfig
   * Lesen von Ereignissen, Datenquellen und Aktionen
 
 Wenn die nativen Profile für Ihre Anforderungen nicht ausreichend sind, können Sie auch eigene Produktprofile erstellen.
-Benutzer müssen stets mit einem Produktprofil verknüpft sein, damit Sie ihnen bestimmte native Berechtigungen zuweisen können, z. B.:
+Benutzende müssen stets mit einem Produktprofil verknüpft sein, damit Sie ihnen bestimmte integrierte Berechtigungen zuweisen können, z. B.:
 
 * **[!UICONTROL Journeys lesen]**
 * **[!UICONTROL Berichte lesen]**
@@ -126,12 +127,12 @@ So erstellen Sie ein Produktprofil und weisen einen Satz von Berechtigungen und 
 
 1. Klicken Sie abschließend auf **[!UICONTROL Speichern]**.
 
-Ihr Profil wurde erstellt und konfiguriert. Anwender, die mit diesem Profil verknüpft sind, können jetzt eine Verbindung mit [!DNL Journey Orchestration] herstellen.
+Ihr Produktprofil wurde erstellt und konfiguriert. Anwender, die mit diesem Profil verknüpft sind, können jetzt eine Verbindung mit [!DNL Journey Orchestration] herstellen.
 
 ## Zuweisen eines Produktprofils {#assigning-product-profile}
 
 Produktprofile werden einer Reihe von Benutzern zugewiesen, die innerhalb Ihres Unternehmens dieselben Rechte haben.
-Die Liste aller nativen Produktprofile mit zugewiesenen Berechtigungen finden Sie in diesem Abschnitt.
+Die Liste aller vordefinierten Produktprofile mit zugewiesenen Berechtigungen finden Sie in diesem Abschnitt.
 
 So weisen Sie einem Benutzer ein Produktprofil für den Zugriff auf [!DNL Journey Orchestration] zu:
 

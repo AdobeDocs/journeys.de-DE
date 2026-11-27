@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Allgemeines
 description: Allgemeine Informationen zu erweiterten Ausdrücken
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '278'
+source-wordcount: '279'
 ht-degree: 100%
 ---
 # Allgemeines {#concept_rcy_qj5_dgb}
@@ -61,6 +62,6 @@ Je nach Verwendungskontext kann der Ausdruckseditor verschiedene Werte zurückge
 
 | Verwendung des erweiterten Ausdruckseditors | Erwarteter zurückgegebener Ausdruckstyp |
 |--- |--- |
-| Bedingung (Bedingung der Datenquelle, Bedingung für das Datum) | boolean |
+| Bedingung (Datenquellenbedingung, Datumsbedingung) | boolean |
 | Benutzerdefinierter Timer | dateTimeOnly |
 | Zuordnung von Aktionsparametern | Beliebig |

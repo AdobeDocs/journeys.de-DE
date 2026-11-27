@@ -2,17 +2,16 @@
 product: adobe campaign
 title: distinctCount
 description: Erfahren Sie mehr über die Funktion „distinctCount“
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
 exl-id: b7844bce-1286-4d9e-b9e6-619c2d467c91
-source-git-commit: d3de66b9b28efa2636f5c0fd5a0d7ccb6132dbdd
-workflow-type: ht
-source-wordcount: '50'
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+workflow-type: tm+mt
+source-wordcount: '51'
 ht-degree: 100%
-
 ---
-
 # distinctCount{#distinctCount}
 
 Zählt die Anzahl verschiedener Werte, wobei Nullwerte ignoriert werden.

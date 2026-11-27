@@ -2,6 +2,7 @@
 product: adobe campaign
 title: inSegment
 description: Erfahren Sie mehr über die Funktion „inSegment“
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '204'
+source-wordcount: '205'
 ht-degree: 100%
 ---
 # inSegment {#inSegment}
@@ -39,7 +40,7 @@ Segmente können drei Status haben:
 
 * vorhanden: Entität befindet sich weiterhin im Segment.
 * realisiert: Entität tritt in das Segment ein.
-* beendet: Entität verlässt das Segment.
+* Ausstieg: Entität verlässt das Segment.
 
 Nur Personen mit den Segmentteilnahmestatus **Realisiert** und **Vorhanden** werden als Mitglieder des Segments betrachtet. Weitere Informationen zum Auswerten eines Segments finden Sie in der [Dokumentation zum Segmentierungs-Service](https://experienceleague.adobe.com/docs/experience-platform/segmentation/tutorials/evaluate-a-segment.html?lang=de#interpret-segment-results).
 

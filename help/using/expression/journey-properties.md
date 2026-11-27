@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Journey-Eigenschaften
 description: Erfahren Sie mehr über die Eigenschaften von Journeys.
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '642'
+source-wordcount: '643'
 ht-degree: 100%
 ---
 # Attribute der Journey-Eigenschaften {#journey-properties}
@@ -38,7 +39,7 @@ Im erweiterten Ausdruckseditor finden Sie die Kategorie **Journey-Eigenschaften*
 
 >[!NOTE]
 >
->Attribute von Journey-Eigenschaften sind auch im einfachen Ausdruckseditor verfügbar. Weitere Informationen finden Sie in [diesem Abschnitt](../building-journeys/condition-activity.md#about_condition)
+>Attribute von Journey Properties sind auch im einfachen Ausdruckseditor verfügbar. Weitere Informationen finden Sie in [diesem Abschnitt](../building-journeys/condition-activity.md#about_condition)
 
 ![](../assets/journey-properties.png)
 
@@ -57,7 +58,7 @@ Im Folgenden finden Sie einige Beispiele für Anwendungsfälle:
 
 * **Warnhinweise bei Fehlern senden**: Sie können eine Benachrichtigung an ein Drittanbietersystem senden, sobald ein Fehler in einer Nachricht auftritt. Dazu richten Sie einen Pfad für den Fehlerfall ein, fügen eine Bedingung und eine benutzerdefinierte Aktion hinzu. Sie können beispielsweise eine Benachrichtigung an einen Slack-Kanal mit der Fehlerbeschreibung senden.
 
-* **Fehler in Berichten optimieren**: Statt nur einen Pfad für fehlerhafte Nachrichten zu haben, können Sie eine Bedingung pro Fehlertyp definieren. Auf diese Weise können Sie die Berichte optimieren und alle Daten zu den Fehlertypen anzeigen.
+* **Fehler in Berichten optimieren**: Statt nur einen Pfad für fehlerhafte Nachrichten zu haben, können Sie eine Bedingung pro Fehlertyp definieren. Auf diese Weise können Sie das Reporting optimieren und alle Daten zu den Fehlertypen anzeigen.
 
 ## Liste der Felder {#journey-properties-fields}
 
@@ -69,7 +70,7 @@ Im Folgenden finden Sie einige Beispiele für Anwendungsfälle:
 | | journeyVersionDescription | Beschreibung der Journey-Version | |
 | | journeyVersion | Journey-Version | |
 | Journey-Instanz | instanceUID | Kennung der Journey-Instanz | ID der Instanz |
-| | externalKey | Externer Schlüssel | Individuelle Kennung, die die Journey auslöst |
+| | externalKey | Externer Schlüssel | Kennung des Kontakts, der die Journey auslöst |
 | | organizationId | Organisationskennung | Markenorganisation |
 | | sandboxName | Sandbox-Name | Name der Sandbox |
 | Identität | profileId | Identitätskennung des Profils | Kennung des Profils in der Journey |
@@ -78,11 +79,11 @@ Im Folgenden finden Sie einige Beispiele für Anwendungsfälle:
 | | currentNodeName | Name des aktuellen Knotens | Name der aktuellen Aktivität (Knoten) |
 | Vorheriger Knoten | previousNodeId | Kennung des vorherigen Knotens | Kennung der vorherigen Aktivität (Knoten) |
 | | previousNodeName | Name des vorherigern Knotens | Name der vorherigen Aktivität (Knoten) |
-| Fehler | lastNodeUIDInError | Kennung des letzten Knotens im Fehler | Kennung der aktuellen fehlerhaften Aktivität (Knoten) |
-| | lastNodeNameInError | Name des letzten Knotens im Fehler | Name der aktuellen fehlerhaften Aktivität (Knoten) |
-| | lastNodeTypeInError | Letzter Knotentyp im Fehler | Fehlertyp der aktuellen fehlerhaften Aktivität (Knoten). Mögliche Typen:<ul><li>Ereignisse: Ereignisse, Reaktionen, SQ (Beispiel: Segmentqualifikation)</li><li>Flusssteuerung: Ende, Bedingung, Warten</li><li>Aktionen: ACS-Aktionen, Sprung, benutzerdefinierte Aktion</li></ul> |
-| | lastErrorCode | Letzter Fehler-Code | Fehler-Code der aktuellen fehlerhaften Aktivität (Knoten). Mögliche Fehler: <ul><li>HTTP-Fehler-Codes</li><li>capped</li><li>timedOut</li><li>Fehler (Beispiel: Standard bei unerwartetem Fehler. Sollte nicht / äußerst selten vorkommen.)</li></ul> |
+| Fehler | lastNodeUIDInError | Kennung des letzten Knotens im Fehler | Kennung der letzten Aktivität (Knoten) mit Fehler |
+| | lastNodeNameInError | Name des letzten Knotens im Fehler | Name der letzten Aktivität (Knoten) mit Fehler |
+| | lastNodeTypeInError | Letzter Knotentyp im Fehler | Fehlertyp der letzten Aktivität (Knoten) mit Fehler. Mögliche Typen:<ul><li>Ereignisse: Ereignisse, Reaktionen, SQ (Beispiel: Segmentqualifikation)</li><li>Flusssteuerung: Ende, Bedingung, Warten</li><li>Aktionen: ACS-Aktionen, Sprung, benutzerdefinierte Aktion</li></ul> |
+| | lastErrorCode | Letzter Fehler-Code | Fehler-Code der letzten Aktivität (Knoten) mit Fehler. Mögliche Fehler: <ul><li>HTTP-Fehler-Codes</li><li>capped</li><li>timedOut</li><li>Fehler (Beispiel: Standard im Fall eines unerwarteten Fehlers. Sollte nicht / äußerst selten vorkommen.)</li></ul> |
 | | lastExecutedActionErrorCode | Fehler-Code der letzten ausgeführten Aktion | Fehler-Code der aktuellen Aktion im Fehler |
-| | lastDataFetchErrorCode | Fehler-Code beim letzten Datenabruf | Fehler-Code beim aktuellen Datenabruf aus Datenquellen |
+| | lastDataFetchErrorCode | Fehler-Code beim letzten Datenabruf | Fehler-Code beim letzten Datenabruf aus Datenquellen |
 | Zeit | lastActionExecutionElapsedTime | Verstrichene Zeit der letzten Aktionsausführung | Zeitaufwand für die Ausführung der aktuellen Aktion |
-| | lastDataFetchElapsedTime | Verstrichene Zeit des letzten Datenabrufs | Zeitaufwand für die Ausführung des aktuellen Datenabrufs aus Datenquellen |
+| | lastDataFetchElapsedTime | Verstrichene Zeit des letzten Datenabrufs | Zeitaufwand für die Ausführung des letzten Datenabrufs aus Datenquellen |

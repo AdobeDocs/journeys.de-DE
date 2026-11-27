@@ -2,6 +2,7 @@
 product: adobe campaign
 title: sum
 description: Erfahren Sie mehr über die Funktion „sum“
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
@@ -18,14 +19,14 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '53'
+source-wordcount: '54'
 ht-degree: 100%
 ---
 # sum {#sum}
 
-Gibt die Summe der Werte eines Satzes von Ausdrücken zurück. Nullwerte werden ignoriert.
+Gibt die Summe der Werte einer Anzahl von Ausdrücken zurück. Nullwerte werden ignoriert.
 
 ## Kategorie
 

@@ -6,15 +6,16 @@ products: journeys
 product_v2:
   - id: cf67d108-ecf9-4fde-af49-3a3c39083bc8
     internal-label: Journey Orchestration
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+badge: label="Legacy" type="Informative"
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '1162'
+source-wordcount: '1163'
 ht-degree: 100%
 ---
 
 # Arbeiten mit der Export-Import-API
 
-Exportieren Sie eine Version der Journey und all ihre zugehörigen Objekte (Journey, Ereignisse, Datenquellen, Feldgruppen, benutzerdefinierte Aktionen) mit einem einzigen API-Aufruf. Die aus dem Export resultierende Payload kann verwendet werden, um die Journey einfach in eine andere Umgebung (Instanz oder Sandbox) zu importieren.
+Exportieren Sie eine Version der Journey und alle ihre zugehörigen Objekte (Journey, Ereignisse, Datenquellen, Feldgruppen, benutzerdefinierte Aktionen) mit einem einzigen API-Aufruf. Die aus dem Export resultierende Payload kann verwendet werden, um die Journey einfach in eine andere Umgebung (Instanz oder Sandbox) zu importieren.
 Mit dieser Funktion können Sie Ihre Journeys über mehrere Instanzen oder für mehrere Testumgebungs-Workflows verwalten.
 
 
@@ -22,7 +23,7 @@ Mit dieser Funktion können Sie Ihre Journeys über mehrere Instanzen oder für 
 
 Die Journey Orchestration Export-Import-API wird in einer Swagger-Datei beschrieben, die [hier](https://adobedocs.github.io/JourneyAPI/docs/) verfügbar ist.
 
-Um diese API mit Ihrer Journey Orchestration-Instanz verwenden zu können, müssen Sie die Adobe I/O-Konsole verwenden. Sie können damit beginnen, indem Sie zuerst [Erste Schritte mit Adobe Developer Console](https://www.adobe.io/apis/experienceplatform/console/docs.html#!AdobeDocs/adobeio-console/master/getting-started.md) und dann die Abschnitte auf dieser Seite befolgen.
+Um diese API mit Ihrer Journey-Orchestrierung-Instanz verwenden zu können, müssen Sie die Adobe I/O-Konsole verwenden. Sie können damit beginnen, indem Sie zuerst [Erste Schritte mit Adobe Developer Console](https://www.adobe.io/apis/experienceplatform/console/docs.html#!AdobeDocs/adobeio-console/master/getting-started.md) und dann die Abschnitte auf dieser Seite befolgen.
 
 Um Ihre Integration zu testen und vorzubereiten, steht Ihnen [hier](https://raw.githubusercontent.com/AdobeDocs/JourneyAPI/master/postman-collections/Journey-Orchestration_Export-import-API_postman-collection.json) eine Postman-Sammlung zur Verfügung.
 
@@ -31,7 +32,7 @@ Um Ihre Integration zu testen und vorzubereiten, steht Ihnen [hier](https://raw.
 
 Wir empfehlen, die folgenden Schritte auszuführen, um Ihre Journeys über Umgebungen hinweg zu exportieren und zu importieren:
 
-1. Erstellen und parametrieren Sie eine Journey in Ihrer Startumgebung. [Weitere Informationen finden Sie hier.](https://experienceleague.adobe.com/docs/journeys/using/building-journeys/about-journey-building/journey.html?lang=de)
+1. Erstellen und konfigurieren Sie eine Journey in Ihrer Startumgebung. [Weitere Informationen finden Sie hier.](https://experienceleague.adobe.com/docs/journeys/using/building-journeys/about-journey-building/journey.html?lang=de)
 1. Stellen Sie sicher, dass die Version der Journey keinen Fehler enthält. [Weitere Informationen finden Sie hier.](https://experienceleague.adobe.com/docs/journeys/using/building-journeys/testing-the-journey.html?lang=de)
 1. Rufen Sie **/list/journeys** API auf, um die UID-Journey und die UID Ihrer aktuellen Journey-Version abzurufen. Bei Bedarf können Sie **/journeys/`{uid}`/latest** aufrufen, um die UID Ihrer aktuellen Journey-Version zu finden.
 1. Rufen Sie die **Export**-API mit den Parametern Ihrer Startumgebung auf (orgID und sandboxName).
@@ -45,7 +46,7 @@ Wir empfehlen, die folgenden Schritte auszuführen, um Ihre Journeys über Umgeb
 
 ## Authentifizierung
 
-### Einrichten von API-Zugriff
+### Einrichten des API-Zugriffs
 
 Der API-Zugriff für Journey Orchestration wird wie folgt eingerichtet: Jeder dieser Schritte wird in der [Adobe I/O-Dokumentation](https://www.adobe.io/authentication/auth-methods.html#!AdobeDocs/adobeio-auth/master/AuthenticationOverview/ServiceAccountIntegration.md) beschrieben.
 
@@ -54,11 +55,11 @@ Der API-Zugriff für Journey Orchestration wird wie folgt eingerichtet: Jeder di
 >Wenn Sie Zertifikate in Adobe I/O verwalten möchten, vergewissern Sie sich, dass Sie in der Admin Console über <b>Systemadministrator</b>-Rechte für das Unternehmen oder ein [Entwicklerkonto](https://helpx.adobe.com/de/enterprise/using/manage-developers.html) verfügen.
 
 1. **Überprüfen Sie, ob Sie ein digitales Zertifikat haben**, oder erstellen Sie bei Bedarf eines. Die mit dem Zertifikat bereitgestellten öffentlichen und privaten Schlüssel werden in den folgenden Schritten benötigt.
-1. **Erstellen Sie eine neue Integration mit dem [!DNL Journey Orchestration]-Service** in Adobe I/O und konfigurieren Sie sie. Der Produktprofilzugriff wird für Journey Orchestration und Adobe Experience Platform benötigt. Dann werden Ihre Anmeldedaten generiert (API-Schlüssel, Client-Geheimnis …).
+1. **Erstellen Sie eine neue Integration mit dem [!DNL Journey Orchestration]-Service** in Adobe I/O und konfigurieren Sie sie. Der Produktprofilzugriff wird für die Journey-Orchestrierung und Adobe Experience Platform benötigt. Dann werden Ihre Anmeldedaten generiert (API-Schlüssel, Client-Geheimnis …).
 
 >[!CAUTION]
 >
->Die JWT-Methode zum Generieren von Zugriffs-Token wird nicht mehr unterstützt. Alle neuen Integrationen müssen mit der [Authentifizierungsmethode OAuth-Server-zu-Server](https://experienceleague.adobe.com/docs/experience-platform/landing/platform-apis/api-authentication.html?lang=de#select-oauth-server-to-server) erstellt werden. Adobe empfiehlt auch, Ihre vorhandenen Integrationen zur OAuth-Methode zu migrieren.
+>Die JWT-Methode zum Generieren von Zugriffs-Token wird nicht mehr unterstützt. Alle neuen Integrationen müssen mit der [Authentifizierungsmethode OAuth-Server-zu-Server](https://experienceleague.adobe.com/docs/experience-platform/landing/platform-apis/api-authentication.html?lang=de#select-oauth-server-to-server) erstellt werden. Adobe empfiehlt auch, Ihre vorhandenen Integrationen auf die OAuth-Methode zu migrieren.
 >
 >Lesen Sie die folgenden wichtigen Dokumentationen:
 >[Handbuch für die Migration Ihrer Anwendungen von JWT zu OAuth](https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/migration/),
@@ -96,7 +97,7 @@ Die resultierende Payload kann verwendet werden, um die Version der Journey in e
 |---|---|---|
 | `[POST]` | /journeyVersions/import | Importieren von Inhalt aus einer Journey-Version, der aus einem Export einer Journey-Version resultiert. |
 | `[GET]` | /journeyVersions/`{uid}`/export | Journey-Version exportieren |
-| `[GET]` | /journeys/`{uid}`/latest | Die aktuelle Journey-Version für eine Journey erhalten |
+| `[GET]` | /journeys/`{uid}`/latest | Die neueste Journey-Version für eine Journey erhalten |
 | `[POST]` | /list/journeys | Metadaten der Journeys und der Journey-Versionen auflisten |
 
 
@@ -107,7 +108,7 @@ Die resultierende Payload kann verwendet werden, um die Version der Journey in e
 * Die Anmeldedaten werden nicht exportiert und ein Platzhalter (z. B. INSERT_SECRET_HERE) wird in die Antwort-Payload eingefügt.
 Nach dem Export-Aufruf müssen Sie die neuen Anmeldedaten (entsprechend der Zielumgebung) manuell einfügen, bevor Sie die Payload in die Zielumgebung importieren.
 
-* Die folgenden Objekte werden exportiert, sie werden jedoch nie in die Zielumgebung importiert. Diese Systemressourcen werden automatisch von Journey Orchestration verwaltet. Sie müssen „INSERT_SECRET_HERE“ nicht ersetzen.
+* Die folgenden Objekte werden exportiert, sie werden jedoch nie in die Zielumgebung importiert. Diese Systemressourcen werden automatisch von Journey-Orchestrierung verwaltet. Sie müssen „INSERT_SECRET_HERE“ nicht ersetzen.
   * **DataProviders**:  „Adobe Campaign Standard Data Provider“ (acsDataProvider) und „Experience Platform“ (acppsDataProvider)
   * **Feldergruppen** (dataEntities): „ProfileFieldGroup“ (acppsDataPack)
 
