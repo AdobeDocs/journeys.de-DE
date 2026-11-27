@@ -2,6 +2,7 @@
 product: adobe campaign
 title: toDecimal
 description: Erfahren Sie mehr über die Funktion „toDecimal“
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '76'
+source-wordcount: '77'
 ht-degree: 100%
 ---
 # toDecimal {#toDecimal}
@@ -41,7 +42,7 @@ Konversion
 |--- |--- |
 | string | konvertiert den Zeichenfolgenwert in eine Dezimalzahl |
 | dateTime | konvertiert das Datum in die Zahl der Millisekunden (Millisekunden der Epoche) |
-| boolean | wandelt den booleschen Wert in 1 um, wenn „true“, und in 0, wenn „false“ |
+| boolean | wandelt den booleschen Wert in 1 um, wenn „wahr“, und in 0, wenn „falsch“ |
 | integer | wird in eine Dezimalzahl konvertiert (Beispiel: 1 wird zu 1,0) |
 
 ## Signaturen und zurückgegebene Typen

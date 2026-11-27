@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Informationen zu Journey Orchestration
 description: Erfahren Sie mehr über die Journey Orchestration
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: User
 level: Beginner
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '458'
+source-wordcount: '459'
 ht-degree: 100%
 ---
 # Über [!DNL Journey Orchestration]{#concept_nd3_mqt_52b}
@@ -45,7 +46,7 @@ Zu diesem Zweck muss ein **technischer Anwender** im Tab „Ereigniskonfiguratio
 Der **technische Anwender** konfiguriert im Tab „Datenquellenkonfiguration“ Folgendes:
 
 * Die diversen Felder, die von Adobe Experience Platform im Journey-Designer angezeigt werden, um Bedingungen und Personalisierungen zu erstellen
-* Die zusätzlichen im Journey-Designer verwendeten benutzerdefinierten Datenquellen. Benutzerdefinierte Datenquellen sind die Verbindungsglieder zwischen [!DNL Journey Orchestration] und Drittanbietersystemen oder -diensten in Form von APIs. So können Sie z. B. ein Drittanbietersystem wie ein Treueprogramm anbinden. Eine Wetter-API wäre ein Beispiel für einen Drittanbieterdienst.
+* Die zusätzlichen im Journey-Designer verwendeten benutzerdefinierten Datenquellen. Benutzerdefinierte Datenquellen sind die Verbindungsglieder zwischen [!DNL Journey Orchestration] und Drittanbietersystemen oder -diensten in Form von APIs. So können Sie z. B. ein Drittanbietersystem wie ein Treuesystem anbinden. Eine Wetter-API wäre ein Beispiel für einen Drittanbieterdienst.
 
 Ein **Business-Anwender** kann mithilfe des Journey-Designers einfach per Drag-and-Drop ein Eintrittsereignis einfügen, Bedingungen hinzufügen und die auszuführende Aktion definieren.
 

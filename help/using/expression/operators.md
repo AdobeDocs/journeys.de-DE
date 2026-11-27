@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Operatoren
 description: Erfahren Sie mehr über Operatoren in erweiterten Ausdrücken
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '514'
+source-wordcount: '515'
 ht-degree: 100%
 ---
 # Operatoren {#concept_wd5_pj5_dgb}
@@ -65,7 +66,7 @@ Es gibt zwei Arten von Operatoren: unäre Operatoren und binäre Operatoren. Es 
 <expression1> and <expression2>
 ```
 
-Sowohl &lt;Ausdruck1> als auch &lt;Ausdruck2> müssen boolesch sein. Das Ergebnis ist boolesch.
+Sowohl &lt;expression1> als auch &lt;expression2> müssen boolesch sein. Das Ergebnis ist boolesch.
 
 Beispiel:
 
@@ -81,7 +82,7 @@ Beispiel:
 <expression1> or <expression2>
 ```
 
-Sowohl &lt;Ausdruck1> als auch &lt;Ausdruck2> müssen boolesch sein. Das Ergebnis ist boolesch.
+Sowohl &lt;expression1> als auch &lt;expression2> müssen boolesch sein. Das Ergebnis ist boolesch.
 
 Beispiel:
 
@@ -173,7 +174,7 @@ Beispiel:
 <expression1> == <expression2>
 ```
 
-Sowohl &lt;Ausdruck1> als auch &lt;Ausdruck2> müssen denselben Datentyp aufweisen. Das Ergebnis ist boolesch.
+Sowohl &lt;expression1> als auch &lt;expression2> müssen denselben Datentyp aufweisen. Das Ergebnis ist boolesch.
 
 Beispiel:
 
@@ -351,7 +352,7 @@ Beide Ausdrücke müssen numerischer Art sein (Ganzzahl oder Dezimalzahl).
 
 Das Ergebnis ist ebenfalls numerisch.
 
-&lt;Ausdruck2> darf nicht gleich 0 sein (gibt 0 zurück).
+&lt;expression2> darf nicht gleich 0 sein (gibt 0 zurück).
 
 Beispiel:
 

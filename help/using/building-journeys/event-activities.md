@@ -2,17 +2,16 @@
 product: adobe campaign
 title: Informationen zu Ereignisaktivitäten
 description: Erfahren Sie mehr über Ereignisaktivitäten
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 3a4ff8b1-bbe7-47c8-9fba-defe4b1d5299
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
-workflow-type: ht
-source-wordcount: '588'
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+workflow-type: tm+mt
+source-wordcount: '589'
 ht-degree: 100%
-
 ---
-
 # Informationen zu Ereignisaktivitäten {#concept_rws_1rt_52b}
 
 
@@ -38,7 +37,7 @@ Wenn Sie auf die Ereignisaktivität auf der Arbeitsfläche klicken, wird der Kon
 
 ## Überwachen von Ereignissen während eines bestimmten {#listening}
 
-Eine in der Journey positionierte Ereignisaktivität überwacht Ereignisse auf unbestimmte Zeit. Damit ein Ereignis nur während einer bestimmten Zeit überwacht wird, müssen Sie für das Ereignis einen Timeout konfigurieren.
+Eine in der Journey positionierte Ereignisaktivität überwacht Ereignisse auf unbestimmte Zeit. Damit ein Ereignis nur während einer bestimmten Zeit überwacht wird, müssen Sie für das Ereignis ein Timeout konfigurieren.
 
 Die Journey überwacht dann das Ereignis während der im Timeout angegebenen Zeit. Wenn ein Ereignis während dieses Zeitraums empfangen wird, wird die Person in den Ereignispfad geleitet. Andernfalls gelangt der Kunde bzw. die Kundin in den Pfad für den Timeout, sofern er definiert ist, oder setzt die Journey fort. Wenn kein Pfad für den Timeout definiert ist, fungiert die Einstellung für den Timeout als Warteaktivität. Dadurch wartet das Profil für einen Zeitraum, der gestoppt werden kann, wenn ein Ereignis vor dem Ende dieser Wartezeit eintritt. Wenn Sie möchten, dass Profile nach einem Timeout von dieser Journey ausgeschlossen werden, müssen Sie einen Pfad für den Timeout festlegen.
 

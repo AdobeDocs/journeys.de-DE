@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Dokumentation – Aktualisierungen
 description: Erfahren Sie mehr über die Aktualisierungen der Dokumentation
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: User
 level: Beginner
@@ -19,9 +20,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '1012'
+source-wordcount: '1013'
 ht-degree: 100%
 ---
 # Dokumentation – Aktualisierungen
@@ -53,7 +54,7 @@ Lesen Sie auch die [Versionshinweise](../release-notes/release-notes.md) von [!D
 * Die folgenden Funktionen wurden hinzugefügt: [filter](../functions/functionfilter.md), [intersect](../functions/functionintersect.md), [toDateOnly](../functions/functiontodateonly.md)
 * Der Datentyp „dateOnly“ wurde in der Dokumentation zum Ausdruckseditor hinzugefügt. [Weitere Informationen](../expression/data-types.md)
 * Es wurden Details zur Aufbewahrungsfrist im Cache für benutzerdefinierte Aktionen hinzugefügt. [Weitere Informationen](../datasource/external-data-sources.md#section_wjp_nl5_nhb)
-* Es wurden Informationen zu Standard-Ports für benutzerdefinierten Aktionen hinzugefügt. [Weitere Informationen](../action/url-configuration.md)
+* Es wurden Informationen zu Standard-Ports für benutzerdefinierte Aktionen hinzugefügt. [Weitere Informationen](../action/url-configuration.md)
 * Es wurden häufig verwendete Beispiele zur Abfrage von Journey-Schrittereignissen im Data Lake hinzugefügt. [Weitere Informationen](../building-journeys/query-examples.md)
 
 ## August 2021
@@ -68,7 +69,7 @@ Lesen Sie auch die [Versionshinweise](../release-notes/release-notes.md) von [!D
 
 ## Januar 2021 {#january-2021}
 
-* Es wurden Best Practices hinzugefügt, wenn eine Journey gleichzeitig mit einer Profilerstellung ausgelöst wird. [Weitere Informationen](../about/limitations.md#journeys-limitation-profile-creation).
+* Es wurden Best Practices für das Auslösen einer Journey gleichzeitig mit der Erstellung eines Profils hinzugefügt. [Weitere Informationen](../about/limitations.md#journeys-limitation-profile-creation).
 
 ## Oktober 2020 {#october-2020}
 
@@ -83,7 +84,7 @@ Lesen Sie auch die [Versionshinweise](../release-notes/release-notes.md) von [!D
 
 * Es wurden Informationen zum Sortieren und Auswählen der Spalten hinzugefügt, die in der Segmentliste angezeigt werden sollen. [Weitere Informationen](../building-journeys/segment-qualification-events.md)
 * Es wurden Informationen zum Kopieren des Namens und der ID eines Segments hinzugefügt, nachdem es ausgewählt wurde. [Weitere Informationen](../building-journeys/segment-qualification-events.md)
-* Experience Platform wurde auf den verschiedenen Seiten harmonisiert.
+* Vorkommen von Experience Platform wurden auf den verschiedenen Seiten harmonisiert.
 
 ## Juli 2020 {#july-2020}
 
@@ -118,7 +119,7 @@ Lesen Sie auch die [Versionshinweise](../release-notes/release-notes.md) von [!D
 * Die Beschränkungen für in Journeys verwendete benutzerdefinierte Aktionen wurden aktualisiert. Sie können auch das **[!UICONTROL URL-Feld]** und die **[!UICONTROL Authentifizierungsparameter]** ändern. [Weitere Informationen](../action/about-custom-action-configuration.md)
 * Es wurden neue Einträge für die kontextuelle Hilfe hinzugefügt. Der Payload-Bereich für die benutzerdefinierte Authentifizierung (in Aktionen und Datenquellen) enthält jetzt ein Hilfesymbol, das auf diesen [Abschnitt](../datasource/external-data-sources.md#section_wjp_nl5_nhb) verweist.
 * Geschlossene Journeys können jetzt gestoppt werden. [Weitere Informationen](../building-journeys/using-the-journey-designer.md)
-* Der Abschnitt zur Beschreibung der Benutzeroberfläche wurde neu angeordnet. [Weitere Informationen](../about/user-interface.md)
+* Der Abschnitt zur Beschreibung der Benutzeroberfläche wurde neu strukturiert. [Weitere Informationen](../about/user-interface.md)
 * Die Auslösung mehrerer Ereignisse wurde dem Abschnitt „Testmodus“ hinzugefügt. [Mehr dazu](../building-journeys/testing-the-journey.md#firing_events)
 * Der Abschnitt „Testmodus“ wurde hinsichtlich des neuen Parameters **[!UICONTROL Wartezeit im Test]** aktualisiert. [Weitere Informationen](../building-journeys/testing-the-journey.md)
 * Der Abschnitt „Testprotokoll“ wurde mit Fehlercodes und Antworten für externe Aufrufe aktualisiert. [Weitere Informationen](../building-journeys/testing-the-journey.md#viewing_logs)

@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Konfigurieren der Ereignisse
 description: Erfahren Sie, wie Sie die Ereignisse für die Journey mit dem erweiterten Anwendungsfall konfigurieren
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '457'
+source-wordcount: '458'
 ht-degree: 100%
 ---
 # Konfigurieren der Ereignisse {#concept_sbp_5cy_w2b}
@@ -46,7 +47,7 @@ Weitere Informationen zur Ereigniskonfiguration finden Sie auf [dieser Seite](..
 
    ![](../assets/journeyuc2_1.png)
 
-1. Wählen Sie anschließend das Schema aus und definieren Sie die für das Ereignis erwartete Payload. Wir wählen die erforderlichen Felder aus dem mit XDM normalisierten Modell. Sie benötigen die Experience Cloud-ID, um die Person in der Echtzeit-Kundenprofildatenbank zu identifizieren: endUserIDs > _experience > mcid > id.
+1. Wählen Sie anschließend das Schema aus und definieren Sie die für das Ereignis erwartete Payload. Wir wählen die erforderlichen Felder aus dem mit XDM normalisierten Modell. Sie benötigen die Experience Cloud-ID, um die Person in der Echtzeit-Kundenprofildatenbank zu identifizieren: &quot;endUserIDs > _experience > mcid > id&quot;.
 
    Außerdem benötigen Sie das Anmeldetoken, um Push-Benachrichtigungen senden zu können: _experience > campaign > message > profile > pushNotificationTokens > token.
 

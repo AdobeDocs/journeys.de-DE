@@ -2,7 +2,8 @@
 keywords: Journeys;Startseite;beliebte Themen
 product: adobe campaign
 title: Produktdokumentation für Journey Orchestration
-description: In unserem Adobe-Handbuch zu Journey Orchestration finden Sie einfache Anleitungen zur Implementierung und Erstellung von Journeys.
+description: In unserem Adobe-Handbuch zu Journey Orchestrationg finden Sie einfache Anleitungen zur Implementierung und Erstellung von Journeys.
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: User
 level: Beginner
@@ -19,9 +20,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '263'
+source-wordcount: '271'
 ht-degree: 100%
 ---
 # Handbuch zu Journey Orchestration {#journeys-documentation}

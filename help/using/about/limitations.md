@@ -1,7 +1,8 @@
 ---
 product: adobe campaign
 title: Einschränkungen bei Journey Orchestration
-description: Erfahren Sie mehr über die Einschränkungen bei Journey Orchestration.
+description: Erfahren Sie mehr über die Einschränkungen bei der Journey-Orchestrierung.
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: User
 level: Beginner
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '637'
+source-wordcount: '638'
 ht-degree: 100%
 ---
 # Einschränkungen {#limitations}
@@ -72,7 +73,7 @@ Im Zusammenhang mit der Verwendung von Journey Orchestration gibt es Einschränk
  
 ## Einschränkungen bei Ereignissen
 
-* Für systemgenerierte Ereignisse müssen Streaming-Daten, die zur Initiierung einer Customer Journey verwendet werden, zunächst innerhalb von Journey Orchestration konfiguriert werden, um eine eindeutige Orchestrierungs-ID zu erhalten. Diese Orchestrierungs-ID muss an die Streaming-Payload angehängt werden, die in Adobe Experience Platform eingeht. Diese Einschränkung gilt nicht für regelbasierte Ereignisse.
+* Für systemgenerierte Ereignisse müssen Streaming-Daten, die zur Initiierung einer Customer Journey verwendet werden, zunächst innerhalb der Journey-Orchestrierung konfiguriert werden, um eine eindeutige Orchestrierungs-ID zu erhalten. Diese Orchestrierungs-ID muss an die Streaming-Payload angehängt werden, die in Adobe Experience Platform eingeht. Diese Einschränkung gilt nicht für regelbasierte Ereignisse.
  
 ## Einschränkungen bei Datenquellen
 

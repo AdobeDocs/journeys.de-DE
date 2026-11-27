@@ -1,18 +1,17 @@
 ---
 product: adobe campaign
 title: Segmentqualifikationsereignisse
-description: Mehr über Segmentqualifikationsereignisse
+description: Erfahren Sie mehr über Segmentqualifikationsereignisse
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: e8e54dbd-8178-4c70-907c-68eb4dc54da7
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
-workflow-type: ht
-source-wordcount: '887'
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+workflow-type: tm+mt
+source-wordcount: '888'
 ht-degree: 100%
-
 ---
-
 # Segmentqualifikationsereignisse {#segment-qualification}
 
 
@@ -72,7 +71,7 @@ Diese Art von Ereignis kann als erster Schritt oder auch später in der Journey 
 
 Die Payload enthält die folgenden Kontextinformationen, die Sie in Bedingungen und Aktionen verwenden können:
 
-* Verhalten (Eintritt, Austritt)
+* Verhalten (Eintritt, Ausstieg)
 * Zeitstempel der Qualifizierung
 * Segmentkennung
 
@@ -102,7 +101,7 @@ Bei Verwendung der Segmentqualifikation für Streaming-Segmente besteht aufgrund
 
 Weitere Informationen zur Streaming-Segmentierung finden Sie auf dieser [Seite](https://experienceleague.adobe.com/docs/experience-platform/segmentation/api/streaming-segmentation.html?lang=de#api)
 
-### So vermeiden Sie Überlastungen{#overloads-speed-segment-qualification}
+### Vermeidung von Überlastungen{#overloads-speed-segment-qualification}
 
 Im Folgenden finden Sie Best Practices, die Ihnen dabei helfen, eine Überlastung der für Journeys genutzten Systeme zu verhindern (Datenquellen, benutzerdefinierte Aktionen, Adobe Campaign Standard-Aktionen).
 

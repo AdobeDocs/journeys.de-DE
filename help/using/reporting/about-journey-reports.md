@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Informationen zu Journey-Berichten
 description: Erfahren Sie, wie Sie Journey-Berichte erstellen können
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '890'
+source-wordcount: '891'
 ht-degree: 100%
 ---
 # Informationen zu Journey-Berichten {#concept_rfj_wpt_52b}
@@ -85,7 +86,7 @@ Die vordefinierte Vorlage **[!UICONTROL Journey-Zusammenfassung]** bietet einen 
 
 ![](../assets/dynamic_report_journey_8.png)
 
-Für jede Tabelle werden Zusammenfassungen und Grafiken erstellt. Die Darstellung dieser Details können Sie in deren Einstellungen ändern.
+Für jede Tabelle werden Zusammenfassungen und Grafiken erstellt. Die Darstellung dieser Details ändern Sie in den jeweiligen Visualisierungseinstellungen.
 
 Die folgenden KPIs stehen oben im Bericht zur Verfügung:
 

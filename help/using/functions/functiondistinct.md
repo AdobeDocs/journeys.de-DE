@@ -2,20 +2,19 @@
 product: adobe campaign
 title: distinct
 description: Erfahren Sie mehr über die Funktion „distinct“
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
 exl-id: 034e4d77-2f0e-4117-9fd4-b9e35ef71a39
-source-git-commit: d3de66b9b28efa2636f5c0fd5a0d7ccb6132dbdd
-workflow-type: ht
-source-wordcount: '151'
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+workflow-type: tm+mt
+source-wordcount: '152'
 ht-degree: 100%
-
 ---
-
 # distinct {#distinct}
 
-Gibt die unterschiedlichen Werte oder Objekte einer angegebenen Liste zurück. Einträge mit Null werden ignoriert.
+Gibt die unterschiedlichen Werte oder Objekte einer angegebenen Liste zurück. Null-Einträge werden ignoriert.
 
 ## Kategorie
 
@@ -64,7 +63,7 @@ Gibt eine Liste mit booleschen Werten zurück.
 
 `distinct(<listDuration>)`
 
-Gibt eine Liste der Dauer zurück.
+Gibt eine Liste mit Dauern zurück.
 
 `distinct(<listObject>)`
 

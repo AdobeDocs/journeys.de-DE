@@ -3,6 +3,7 @@ product: adobe campaign
 title: Beschreibung der Begrenzungs-API
 description: Erfahren Sie mehr über die Capping-API.
 products: journeys
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -19,9 +20,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '639'
+source-wordcount: '640'
 ht-degree: 100%
 ---
 
@@ -52,7 +53,7 @@ Mit der Begrenzungs-API können Sie Begrenzungskonfigurationen erstellen, konfig
 | [!DNL DELETE] | /endpointConfigs/`{uid}` | Endpunktbegrenzungskonfiguration löschen |
 
 Bei der Erstellung oder Aktualisierung einer Konfiguration wird automatisch eine Überprüfung durchgeführt, um die Syntax und Integrität der Payload sicherzustellen.
-Wenn Probleme auftreten, gibt der Vorgang eine Warnung oder Fehler zurück, die Ihnen beim Korrigieren der Konfiguration helfen.
+Wenn Probleme auftreten, gibt der Vorgang Warnungen oder Fehler zurück, die Ihnen beim Korrigieren der Konfiguration helfen.
 
 ## Endpunktkonfiguration
 
@@ -140,7 +141,7 @@ Nach dem Herunterladen und Hochladen in Postman müssen Sie drei Variablen hinzu
 * `{BASE_PATH}`: Einstiegspunkt für die API. Der Wert lautet „/authoring“
 * `{SANDBOX_NAME}`: der Header **x-sandbox-name** (z. B. „prod“), der dem Sandbox-Namen entspricht, in dem die API-Vorgänge stattfinden. Weiterführende Informationen dazu finden Sie unter [Sandbox-Übersicht](https://experienceleague.adobe.com/docs/experience-platform/sandbox/home.html?lang=de).
 
-Im folgenden Abschnitt finden Sie die sortierte Liste der Rest-API-Aufrufe, um den Anwendungsfall auszuführen.
+Im folgenden Abschnitt finden Sie die sortierte Liste der REST-API-Aufrufe, um den Anwendungsfall auszuführen.
 
 Anwendungsfall 1: **Erstellen und Bereitstellen einer neuen Begrenzungskonfiguration**
 
@@ -165,7 +166,7 @@ Anwendungsfall 3: **Aufheben einer Bereitstellung und Löschen einer bereitgeste
 
 Anwendungsfall 4: **Löschen einer bereitgestellten Begrenzungskonfiguration.**
 
-In nur einem API-Aufruf können Sie die Bereitstellung aufheben und die Konfiguration mithilfe des forceDelete-Parameters löschen.
+Mit nur einem API-Aufruf können Sie die Bereitstellung aufheben und die Konfiguration mithilfe des forceDelete-Parameters löschen.
 1. list
 1. delete mit forceDelete-Parameter
 

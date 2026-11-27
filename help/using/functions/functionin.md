@@ -2,6 +2,7 @@
 product: adobe campaign
 title: in
 description: Erfahren Sie mehr über die Funktion „in“
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
@@ -18,14 +19,14 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '113'
+source-wordcount: '114'
 ht-degree: 100%
 ---
 # in {#in}
 
-Überprüft, ob sich der erste Argumentwert in der Liste befindet. Die Prüfung wird mithilfe eines Gleichzeichens für jeden Argumentwert durchgeführt. Gibt „true“ zurück, wenn der Argumentwert gefunden wurde, andernfalls „false“.
+Überprüft, ob sich der erste Argumentwert in der Liste befindet. Die Prüfung wird durch einen Gleichheitsvergleich für jeden Argumentwert durchgeführt. Gibt „wahr“ zurück, wenn der Argumentwert gefunden wurde, andernfalls „falsch“.
 
 Der Typ von `<expression>` muss mit Elementen der Liste übereinstimmen. Zur Erinnerung: Typen von Elementen in der Liste müssen miteinander übereinstimmen.
 

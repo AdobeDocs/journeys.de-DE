@@ -2,17 +2,16 @@
 product: adobe campaign
 title: Endaktivität
 description: Erfahren Sie mehr über die Endaktivität
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: c2352bbe-f6a3-4815-9c43-2e170b3ba84c
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
-workflow-type: ht
-source-wordcount: '113'
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+workflow-type: tm+mt
+source-wordcount: '114'
 ht-degree: 100%
-
 ---
-
 # Endaktivität{#section_vqp_4ft_dgb}
 
 

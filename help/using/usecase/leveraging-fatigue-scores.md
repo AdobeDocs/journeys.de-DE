@@ -5,9 +5,10 @@ description: Erfahren Sie, wie Sie in Journeys Ermüdungswerte nutzen
 product_v2:
   - id: cf67d108-ecf9-4fde-af49-3a3c39083bc8
     internal-label: Journey Orchestration
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+badge: label="Legacy" type="Informative"
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '283'
+source-wordcount: '284'
 ht-degree: 100%
 ---
 
@@ -25,14 +26,14 @@ Führen Sie die auf [dieser Seite](../event/about-events.md) beschriebenen Schri
 
 ## Konfigurieren der Datenquelle {#section_o3n_4yy_wfb}
 
-Führen Sie folgende Schritte aus, um die Ermüdungswertfelder in der integrierten Datenquelle auszuwählen:
+Führen Sie folgende Schritte aus, um die Ermüdungswertfelder in der nativen Datenquelle auszuwählen:
 
 1. Wählen Sie im Menübereich **[!UICONTROL Admin]** aus. Klicken Sie im Abschnitt **[!UICONTROL Datenquellen]** auf **[!UICONTROL Verwalten]**.
 1. Wählen Sie die integrierte Adobe Experience Platform-Datenquelle aus.
 
    ![](../assets/journey23.png)
 
-1. Vergewissern Sie sich, dass die für Ihre Anwendungsfälle erforderlichen Felder ausgewählt sind.
+1. Vergewissern Sie sich, dass die für Ihren Anwendungsfall erforderlichen Felder ausgewählt sind.
 1. Klicken Sie auf **[!UICONTROL Neue Feldergruppe hinzufügen]**, wählen Sie das Modell **[!UICONTROL Profil]** und fügen Sie die Felder **[!UICONTROL fatigueLevel]** und **[!UICONTROL fatigueScore]** hinzu (unter _journeyAI > emailScore > fatigue_).
 
    ![](../assets/journeyuc3_1.png)

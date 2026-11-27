@@ -2,17 +2,16 @@
 product: adobe campaign
 title: Datenabruffelder für journeyStep-Ereignisse
 description: Datenabruffelder für journeyStep-Ereignisse
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 4df471ae-c6b7-452e-8e44-a108d0da276f
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
-workflow-type: ht
-source-wordcount: '430'
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+workflow-type: tm+mt
+source-wordcount: '431'
 ht-degree: 100%
-
 ---
-
 # Datenabruffelder für journeyStep-Ereignisse {#sharing-fetch-fields}
 
 
@@ -26,7 +25,7 @@ ht-degree: 100%
 
 Dieses Mixin wird von journeyStepEvent und journeyStepProfileEvent geteilt.
 
-Bei einer Schrittverarbeitung kann es N Datenabrufe für Feldergruppen geben.
+Bei einer Schrittverarbeitung kann es N Datenabrufe in Feldgruppen geben.
 
 ## fetchTotalTime
 

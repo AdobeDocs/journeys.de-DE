@@ -2,17 +2,16 @@
 product: adobe campaign
 title: Verwenden benutzerdefinierter Aktionen
 description: Erfahren Sie mehr über Aktionsaktivitäten
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 9996d1eb-ddef-46dd-aaa9-c37fa9deb2f9
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
-workflow-type: ht
-source-wordcount: '314'
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+workflow-type: tm+mt
+source-wordcount: '315'
 ht-degree: 100%
-
 ---
-
 # Verwenden benutzerdefinierter Aktionen {#section_f2c_hbg_nhb}
 
 
@@ -66,7 +65,7 @@ Geben Sie bei Bedarf den Wert der dynamischen Header-Felder an:
 
 ## Aktionsparameter
 
-Im Abschnitt **[!UICONTROL Aktionsparameter]** sehen Sie die Nachrichtenparameter, die als _Variable_ definiert sind. Für diese Parameter können Sie festlegen, wo diese Informationen abgerufen werden sollen (Beispiel: Ereignisse, Datenquellen), Werte manuell übergeben oder den erweiterten Ausdruckseditor für erweiterte Anwendungsfälle verwenden. Erweiterte Anwendungsfälle können Datenmanipulationen und andere Funktionen sein. [Weitere Informationen](../expression/expressionadvanced.md).
+Im Abschnitt **[!UICONTROL Aktionsparameter]** sehen Sie die Nachrichtenparameter, die als _Variable_ definiert sind. Für diese Parameter können Sie festlegen, wo diese Informationen abgerufen werden sollen (Beispiel: Ereignisse, Datenquellen), Werte manuell übergeben oder den erweiterten Ausdruckseditor für erweiterte Anwendungsfälle verwenden. Erweiterte Anwendungsfälle können Datenmanipulation und die Verwendung anderer Funktionen sein. [Weitere Informationen](../expression/expressionadvanced.md).
 
 **Verwandte Themen**
 

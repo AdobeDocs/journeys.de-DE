@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Erstellen von Journey-Berichten
 description: Erfahren Sie, wie Sie Journey-Berichte erstellen können
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '960'
+source-wordcount: '961'
 ht-degree: 100%
 ---
 # Erstellen von Journey-Berichten {#concept_rfj_wpt_52b}
@@ -76,7 +77,7 @@ So greifen Sie auf die Berichte zu Ihren Journeys zu und beginnen damit, den Erf
 
 ## Panels hinzufügen{#adding-panels}
 
-### Leeres Panel hinzufügen {#adding-a-blank-panel}
+### Hinzufügen eines leeren Panels {#adding-a-blank-panel}
 
 Um mit der Berichterstellung zu beginnen, fügen Sie einem vordefinierten oder benutzerdefinierten Bericht Panels hinzu. Jedes Bedienfeld enthält unterschiedliche Datensätze und besteht aus Freiformtabellen und Visualisierungen.
 
@@ -92,7 +93,7 @@ In diesen Panels können Sie nach Bedarf Ihre Berichte erstellen. Sie können be
 
 Dann können Sie eine Freiformtabelle in Ihr Bedienfeld einfügen, um mit der Datensuche zu beginnen.
 
-### Freiformtabelle hinzufügen {#adding-a-freeform-table}
+### Hinzufügen einer Freiformtabelle {#adding-a-freeform-table}
 
 Mit Freiformtabellen kann eine Tabelle erstellt werden, in der Daten unter Verwendung der unterschiedlichen Messwerte und Dimensionen im Bereich **[!UICONTROL Komponente]** analysiert werden.
 
@@ -140,7 +141,7 @@ Mit Komponenten können Sie Ihren Berichten unterschiedliche Dimensionen, Messwe
 
 1. Jede im Tab **[!UICONTROL Komponenten]** angezeigte Kategorie enthält die fünf am häufigsten verwendeten Elemente. Klicken Sie auf den Namen einer Kategorie, um die gesamte Liste mit Komponenten zu öffnen.
 
-   Der Komponentenbereich ist in drei Kategorien unterteilt:
+   Die Komponententabelle ist in drei Kategorien unterteilt:
 
    * **[!UICONTROL Dimensionen]**: Hier erhalten Sie Informationen vom Versandlog, wie Details zum Browser oder zur Domain des Benutzers oder darüber, wie erfolgreich ein Versand war.
    * **[!UICONTROL Metriken]**: Hier erhalten Sie Details zum Status einer Nachricht, z. B. ob eine Nachricht zugestellt und von einem Benutzer geöffnet wurde.
@@ -152,7 +153,7 @@ Sie können beliebig viele Komponenten verschieben und miteinander vergleichen.
 
 ## Visualisierungen hinzufügen{#adding-visualizations}
 
-Im Tab **[!UICONTROL Visualisierungen]** können Sie per Drag-and-Drop Visualisierungselemente wie Bereich, Kreis und Diagramm auswählen. Durch diese Elemente können Sie Ihre Daten unterschiedlich grafisch darstellen.
+Im Tab **[!UICONTROL Visualisierungen]** können Sie per Drag-and-Drop Visualisierungselemente wie Bereich, Kreis und Diagramm auswählen. Visualisierungen liefern grafische Darstellungen Ihrer Daten.
 
 1. Ziehen Sie im Tab **[!UICONTROL Visualisierungen]** ein Visualisierungselement in ein Panel.
 
@@ -171,7 +172,7 @@ Im Tab **[!UICONTROL Visualisierungen]** können Sie per Drag-and-Drop Visualisi
    * **[!UICONTROL Normalisierung]**: Erzwingt die Übereinstimmung von Werten.
    * **[!UICONTROL Zwei Achsen anzeigen]**: Fügt Ihrem Diagramm eine weitere Achse hinzu.
    * **[!UICONTROL Grenzwert für max. Anzahl Elemente]**: Beschränkt die Anzahl der dargestellten Diagramme.
-   * **[!UICONTROL Schwellenwert]**: Ermöglicht das Festlegen eines Schwellenwerts für Ihr Diagramm. Sie wird als schwarz gepunktete Linie dargestellt.
+   * **[!UICONTROL Schwellenwert]**: Ermöglicht das Festlegen eines Schwellenwerts für Ihr Diagramm. Sie wird als schwarze gepunktete Linie dargestellt.
 
    ![](../assets/dynamic_report_visualization_3.png)
 

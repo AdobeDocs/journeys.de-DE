@@ -1,7 +1,8 @@
 ---
 product: adobe campaign
 title: Informationen zu Adobe Experience Platform-Segmenten
-description: Erfahren Sie, wie Sie ein Adobe Experience Platformen-Segment konfigurieren
+description: Erfahren Sie, wie Sie ein Adobe Experience Platform-Segment konfigurieren
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '425'
+source-wordcount: '426'
 ht-degree: 100%
 ---
 # Informationen zu Adobe Experience Platform-Segmenten {#about-segments}
@@ -42,7 +43,7 @@ Im Folgenden finden Sie die Möglichkeiten von [!DNL Journey Orchestration] bei 
 
 * Zugreifen auf die Liste von Adobe Experience Platform-Segmenten. Lesen Sie diesbezüglich auch den Abschnitt [Erstellen eines Segments](../segment/creating-a-segment.md).
 * Erstellen von Segmenten direkt in [!DNL Journey Orchestration] auf gleiche Weise wie mit dem Segmentierungsdienst. Lesen Sie diesbezüglich auch den Abschnitt [Erstellen eines Segments](../segment/creating-a-segment.md).
-* Verwenden von Segmenten in Bedingungen Ihrer Journey mit dem einfachen oder erweiterten Ausdruckseditor. Siehe [Verwenden von Segmenten in Bedingungen](../segment/using-a-segment.md).
+* Verwenden Sie Segmente in den Bedingungen Ihrer Journey mit dem einfachen oder erweiterten Ausdruckseditor. Siehe [Verwenden von Segmenten in Bedingungen](../segment/using-a-segment.md).
 * Hinzufügen eines Ereignisses vom Typ **[!UICONTROL Segmentqualifikation]** zu Ihrer Journey, um die Ein- und Austritte von Profilen in Adobe Experience Platform-Segmenten zu beobachten. Siehe [Ereignisaktivitäten](../building-journeys/segment-qualification-events.md).
 
 ## Auswertungsmethode in Journey Orchestration {#evaluation-method-in-journey-orchestration}
@@ -56,6 +57,6 @@ Die Entscheidung zwischen Batch- und Streaming-Segmentierung wird für jede Segm
 
 Sie können die Auswertungsmethode für jedes Segment in der Spalte **[!UICONTROL Auswertungsmethode]** der Segmentliste anzeigen.
 
-Nachdem Sie ein Segment zum ersten Mal definiert haben, werden Profile zur Zielgruppe hinzugefügt, wenn sie sich qualifizieren.
+Nachdem Sie ein Segment zum ersten Mal definiert haben, werden Profile zur Zielgruppe hinzugefügt, wenn sie die Kriterien erfüllen.
 
 Das Auffüllen der Zielgruppe anhand früherer Daten kann bis zu 24 Stunden dauern. Nachdem die Audience aufgefüllt wurde, wird sie kontinuierlich aktuell gehalten und ist immer für die Zielgruppenbestimmung bereit.

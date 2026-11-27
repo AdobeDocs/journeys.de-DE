@@ -7,9 +7,10 @@ exl-id: 9ed62a74-3c51-4f15-af8a-d530ddf80b51
 product_v2:
   - id: cf67d108-ecf9-4fde-af49-3a3c39083bc8
     internal-label: Journey Orchestration
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+badge: label="Legacy" type="Informative"
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '481'
+source-wordcount: '482'
 ht-degree: 100%
 ---
 # Dynamisches Übergeben von Sammlungen mithilfe benutzerdefinierter Aktionen{#passing-collection}
@@ -77,7 +78,7 @@ Sie können eine Sammlung in benutzerdefinierten Aktionsparametern übergeben, d
   }
   ```
 
-* Um Sammlungen im Testmodus zu testen, müssen Sie den Code-Ansichtsmodus verwenden. Der Code-Ansichtsmodus wird derzeit für Geschäftsereignisse nicht unterstützt. Sie können eine Sammlungen nur mit einem einzelnen Element senden.
+* Um Sammlungen im Testmodus zu testen, müssen Sie den Code-Ansichtsmodus verwenden. Der Code-Ansichtsmodus wird derzeit für Geschäftsereignisse nicht unterstützt. Sie können nur eine Sammlung mit einem einzelnen Element senden.
 
 ## Allgemeines Verfahren {#general-procedure}
 
@@ -107,7 +108,7 @@ In diesem Abschnitt verwenden wir das folgende JSON-Payload-Beispiel. Dies ist e
 }
 ```
 
-Sie können sehen, dass „Produkte“ ein Array von zwei Objekten ist. Sie müssen mindestens ein Objekt haben.
+Sie können sehen, dass „products“ ein Array von zwei Objekten ist. Sie müssen mindestens ein Objekt haben.
 
 1. Erstellen Sie Ihre benutzerdefinierte Aktion. Weitere Informationen finden Sie auf [dieser Seite](../action/about-custom-action-configuration.md).
 
@@ -121,7 +122,7 @@ Sie können sehen, dass „Produkte“ ein Array von zwei Objekten ist. Sie müs
    >
    >Der Feldtyp wird gemäß dem Payload-Beispiel automatisch abgeleitet.
 
-1. Wenn Sie Objekte dynamisch übergeben möchten, müssen Sie sie als Variablen festlegen. In diesem Beispiel legen wir „Produkte“ als Variable fest. Alle im Objekt enthaltenen Objektfelder werden automatisch als Variablen festgelegt.
+1. Wenn Sie Objekte dynamisch übergeben möchten, müssen Sie sie als Variablen festlegen. In diesem Beispiel legen wir „products“ als Variable fest. Alle im Objekt enthaltenen Objektfelder werden automatisch als Variablen festgelegt.
 
    >[!NOTE]
    >
@@ -137,7 +138,7 @@ Sie können sehen, dass „Produkte“ ein Array von zwei Objekten ist. Sie müs
 
    ![](../assets/uc-collection-3.png)
 
-1. Geben Sie für jedes der folgenden Objektfelder den entsprechenden Feldnamen aus dem Quell-XDM-Schema ein. Wenn die Namen identisch sind, ist dies nicht erforderlich. In unserem Beispiel müssen wir nur „Produkt-ID“ und „Farbe“ definieren.
+1. Geben Sie für jedes der folgenden Objektfelder den entsprechenden Feldnamen aus dem Quell-XDM-Schema ein. Wenn die Namen identisch sind, ist dies nicht erforderlich. In unserem Beispiel müssen wir nur „product id“ und „color“ definieren.
 
    ![](../assets/uc-collection-4.png)
 

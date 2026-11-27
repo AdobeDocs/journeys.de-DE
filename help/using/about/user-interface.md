@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Die Benutzeroberfläche
 description: Erfahren Sie mehr über die Benutzeroberfläche
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '1042'
+source-wordcount: '1043'
 ht-degree: 100%
 ---
 # Benutzeroberfläche{#concept_rcq_lqt_52b}
@@ -90,7 +91,7 @@ In den verschiedenen Listen können Sie grundlegende Aktionen für einzelne Elem
 
 Bei der Definition von [Ereignis-Payload](../event/defining-the-payload-fields.md), [Feldgruppen-Payload](../datasource/field-groups.md) und der Auswahl von Feldern im [Ausdruckseditor](../expression/expressionadvanced.md) wird der Anzeigename zusätzlich zum Feldnamen angezeigt. Diese Informationen werden aus der Schemadefinition im Experience-Datenmodell abgerufen.
 
-Wenn beim Einrichten von Schemata Deskriptoren wie „xdm:alternateDisplayInfo“ bereitgestellt werden, ersetzen die benutzerfreundlichen Namen Anzeigenamen. Dies ist besonders beim Arbeiten mit „eVars“und generischen Feldern nützlich.Sie können die Deskriptoren für benutzerfreundliche Namen über einen API-Aufruf konfigurieren. Weitere Informationen finden Sie im [Entwicklerhandbuch zur Schema Registry](https://experienceleague.adobe.com/docs/experience-platform/xdm/api/getting-started.html?lang=de).
+Wenn beim Einrichten von Schemata Deskriptoren wie „xdm:alternateDisplayInfo“ bereitgestellt werden, ersetzen die benutzerfreundlichen Namen Anzeigenamen. Dies ist besonders beim Arbeiten mit „eVars“ und generischen Feldern nützlich.Sie können die Deskriptoren für benutzerfreundliche Namen über einen API-Aufruf konfigurieren. Weitere Informationen finden Sie im [Entwicklerhandbuch zur Schema Registry](https://experienceleague.adobe.com/docs/experience-platform/xdm/api/getting-started.html?lang=de).
 
 ![](../assets/xdm-from-descriptors.png)
 
@@ -98,7 +99,7 @@ Wenn ein benutzerfreundlicher Name verfügbar ist, wird das Feld als `<friendly-
 
 >[!NOTE]
 >
->Benutzerfreundliche Namen werden nicht abgerufen, wenn Sie Felder aus einer Vereinigungsmenge von Schemata auswählen.
+>Benutzerfreundliche Namen werden nicht abgerufen, wenn Sie Felder aus einer Vereinigung von Schemata auswählen.
 
 ## Barrierefreiheit{#accessibility}
 
@@ -167,7 +168,7 @@ Konfigurationsbereich dieser Elemente:
     <td>Tab</td>
   </tr>
   <tr>
-    <td>Speichern der Änderungen und Schließen des Konfigurationsbereichs</td>
+    <td>Speichern von Änderungen und Schließen des Konfigurationsbereichs</td>
     <td>Eingabetaste</td>
   </tr>
   <tr>

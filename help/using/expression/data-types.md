@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Datentypen
 description: Erfahren Sie mehr über die Datentypen in erweiterten Ausdrücken
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '719'
+source-wordcount: '720'
 ht-degree: 100%
 ---
 # Datentypen {#concept_gp3_rj5_dgb}
@@ -34,7 +35,7 @@ ht-degree: 100%
 >_Diese Dokumentation bezieht sich auf veraltete Journey Orchestration-Materialien, die durch Journey Optimizer ersetzt wurden. Wenden Sie sich an Ihr Accountteam, wenn Sie Fragen zu Ihrem Zugriff auf Journey Orchestration oder Journey Optimizer haben._
 
 
-Technisch gesehen enthält eine Konstante immer einen Datentyp. Wörtlich genommen geben wir nur den Wert an. Der Datentyp kann aus dem Wert abgeleitet werden (z. B. Zeichenfolge, Ganzzahl, Dezimalzahl usw.). Für bestimmte Fälle wie Datum und Uhrzeit verwenden wir spezielle Funktionen für die Darstellung.
+Technisch gesehen enthält eine Konstante immer einen Datentyp. Im wörtlichen Ausdruck geben wir nur den Wert an. Der Datentyp kann aus dem Wert abgeleitet werden (z. B. Zeichenfolge, Ganzzahl, Dezimalzahl usw.). Für bestimmte Fälle wie Datum und Uhrzeit verwenden wir spezielle Funktionen für die Darstellung.
 
 In den folgenden Abschnitten finden Sie Informationen zu den verschiedenen Ausdrücken von Datentypen und wie sie dargestellt werden.
 
@@ -42,7 +43,7 @@ In den folgenden Abschnitten finden Sie Informationen zu den verschiedenen Ausdr
 
 **Beschreibung**
 
-Allgemeine Zeichenfolge. Er hat keine bestimmte Größe außer der impliziten Größe, die aus der Umgebung stammt, z. B. die verfügbare Speicherkapazität.
+Allgemeine Sequenz von Zeichen. Er hat keine bestimmte Größe außer der impliziten Größe, die aus der Umgebung stammt, z. B. die verfügbare Speicherkapazität.
 
 JSON-Format: Zeichenfolge
 
@@ -118,7 +119,7 @@ Serialisierungsformat: mit „.“ als Dezimaltrennzeichen.
 
 **Beschreibung**
 
-Boolescher Wert in Kleinbuchstaben: true (wahr) oder false (falsch)
+Boolescher Wert in Kleinbuchstaben: true oder false
 
 JSON-Format: Boolesch
 
@@ -203,17 +204,17 @@ date("2021-02-19T00.00")
 
 Datums-/Zeitkonstante, die auch die Zeitzone berücksichtigt. Es wird Datum + Uhrzeit mit einem Versatz relativ zur UTC dargestellt.
 
-Mit den zusätzlichen Informationen zum Versatz kann ein bestimmter Zeitpunkt dargestellt werden. Sie bieten die Möglichkeit, einen bestimmten Zeitpunkt an einem bestimmten Ort der Welt darzustellen.
+Mit den zusätzlichen Informationen zum Versatz kann ein bestimmter Zeitpunkt dargestellt werden. Es bietet die Möglichkeit, einen bestimmten Zeitpunkt an einem bestimmten Ort der Welt darzustellen.
 
 JSON-Format: Zeichenfolge.
 
-Kann in einer toDateTime-Funktion gekapselt sein.
+Es kann in einer toDateTime-Funktion eingebettet werden.
 
 Serialisierungsformat: ISO-8601, erweitertes Versatz-Datums-/Uhrzeitformat.
 
 Verwendet das DateTimeFormatter ISO_OFFSET_DATE_TIME zur Deserialisierung und Serialisierung des Wertes. [Weitere Informationen](https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html#ISO_OFFSET_DATE_TIME)
 
-Sie können auch eine Ganzzahl übergeben, die einen Epochenwert übergibt. [Weitere Informationen](https://www.epochconverter.com)
+Sie können auch eine Ganzzahl übergeben, die einen Epochenwert darstellt. [Weitere Informationen](https://www.epochconverter.com)
 
 Die Zeitzone kann durch einen Versatz oder einen Zeitzonen-Code angegeben werden (Beispiel: Europa/Paris, Z – bedeutet UTC).
 

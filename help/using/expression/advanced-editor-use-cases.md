@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Verwenden des erweiterten Ausdruckseditors
 description: Erfahren Sie, wie Sie erweiterte Ausdrücke erstellen
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '554'
+source-wordcount: '555'
 ht-degree: 100%
 ---
 # Beispiele für erweiterte Ausdrücke
@@ -53,7 +54,7 @@ Angenommen, Sie möchten Kunden mit einem Warenkorbabbruch in den letzten sieben
 
 **Erstellen Sie dazu die folgenden Bedingungen:**
 
-Sprechen Sie in erster Linie Kunden an, die den Online-Store besucht, aber in den letzten sieben Tagen keine Bestellung abgeschlossen haben.
+Sprechen Sie in erster Linie Kunden an, die den Onlinestore besucht, aber in den letzten sieben Tagen keine Bestellung abgeschlossen haben.
 
 <!--
 **This expression looks for a specified value in a string value:**
@@ -63,13 +64,13 @@ Sprechen Sie in erster Linie Kunden an, die den Online-Store besucht, aber in de
 
 **Dieser Ausdruck sucht nach allen Ereignissen für diese Person, die in den letzten sieben Tagen spezifiziert wurden:**
 
-Anschließend werden alle Ereignisse vom Typ addtocart ausgewählt, die nicht in completePurchase umgewandelt wurden.
+Anschließend werden alle Ereignisse vom Typ addToCart ausgewählt, die nicht in completePurchase umgewandelt wurden.
 
 >[!NOTE]
 >
 >Um Felder schnell in den Ausdruck einzufügen, doppelklicken Sie auf das Feld im linken Panel des Editors.
 
-Der angegebene Zeitstempel dient als der Datums-/Uhrzeitwert, der zweite bezeichnet die Anzahl der Tage.
+Der angegebene Zeitstempel dient als Datums-/Uhrzeitwert, der zweite als Anzahl der Tage.
 
 ```json
         in( "addToCart", #{ExperiencePlatformDataSource
