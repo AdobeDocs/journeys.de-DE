@@ -3,11 +3,8 @@ product: adobe campaign
 title: Informationen zum Erstellen von Journeys
 description: Erfahren Sie, wie Sie als Business-Anwender Ereignis-, Orchestrierungs- und Aktionsaktivitäten kombinieren, um eine Journey zu erstellen.
 badge: label="Legacy" type="Informative"
-feature: Journeys
-role: User
-level: Intermediate
 exl-id: 540b5142-9323-4cc1-9b5a-3fa20a5945bf
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '625'
 ht-degree: 100%
